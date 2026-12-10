@@ -10,6 +10,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.7.0] - 2026-12-10
+
+Commit `0244144`. Approuvé par Gersom (carte de décision, 2026-12-10 15 h 15, heure de Toronto).
 ### Modifié
 - Menu et pied de page : « Syndicat » devient « À propos » (page /conseil/).
 - « Nos valeurs » : une courte phrase sous chaque valeur (Respect, Transparence, Écoute, Sécurité, Entraide).
@@ -18,6 +20,8 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 - Page À propos : section « Notre histoire » (frise 1747 → 2023, secteur P, construction des immeubles en 2003 selon le rôle d'évaluation, arrivée du REM) avec un fait cocasse (« Forgetville ») et ses sources.
 
 ## [3.6.1] - 2026-12-10
+
+Commit `a8296b6`. Approuvé par Gersom (carte de décision, 2026-12-10 15 h 15, heure de Toronto).
 ### Modifié
 - Accueil : le bloc « Bienvenue chez vous » ne chevauche plus la photo ; il est placé juste en dessous pour laisser la photo entièrement visible (ordinateur et mobile).
 
