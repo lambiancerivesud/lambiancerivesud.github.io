@@ -112,3 +112,14 @@ b.addEventListener('click',function(){if(d.showModal)d.showModal();else location
 d.querySelector('.urg-x').addEventListener('click',function(){d.close();b.focus()});
 d.addEventListener('click',function(e){if(e.target===d)d.close()});
 })();
+
+/* Carrousel des avis : flèches qui font défiler la piste */
+(function(){
+document.querySelectorAll('.carousel').forEach(function(c){
+ var t=c.querySelector('.car-track');if(!t)return;
+ var btns=c.querySelectorAll('.car-btn');
+ function upd(){var max=t.scrollWidth-t.clientWidth-2;btns[0].disabled=t.scrollLeft<=2;btns[1].disabled=t.scrollLeft>=max}
+ btns.forEach(function(b){b.addEventListener('click',function(){var s=t.querySelector('.slide');var w=s?s.getBoundingClientRect().width+16:t.clientWidth;t.scrollBy({left:w*+b.dataset.dir,behavior:'smooth'})})});
+ t.addEventListener('scroll',function(){window.requestAnimationFrame(upd)});window.addEventListener('resize',upd);upd();
+});
+})();
