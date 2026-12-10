@@ -10,6 +10,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.5.0] - 2026-12-10
+
+Commit `91b6805`. Approuvé par Gersom (carte de décision, 2026-12-10 14 h 45, heure de Toronto).
 ### Modifié
 - Accueil : une seule photo d'immeuble au lieu des deux (1500 et 1470).
 - Bouton « Urgence » retiré de l'en-tête : l'action principale devient « Demandes et urgence » (bouton à droite, barre du bas « Demandes »). La page commence par les 3 numéros d'urgence (911, gardien, AKWA), puis le formulaire.
