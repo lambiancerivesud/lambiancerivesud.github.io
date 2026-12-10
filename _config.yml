@@ -2,7 +2,7 @@
 title: "L'Ambiance Rive-Sud"
 description: "Infos résidents du Syndicat des copropriétaires de L'Ambiance Rive-Sud, 1470 et 1500, rue Palerme, Brossard : nouvelles, règlements, procédures et urgences."
 # Version du site : doit correspondre à la première entrée de CHANGELOG.md.
-version: "3.8.0"
+version: "3.8.1"
 lang: fr_CA
 locale: fr_CA
 email: lambiancerivesud@gmail.com

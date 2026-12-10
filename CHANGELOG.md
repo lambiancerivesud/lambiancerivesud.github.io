@@ -9,6 +9,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.8.1] - 2026-12-10
+### Modifié
+- Pied de page : le logo DITAGIL n'est plus un lien (plus de renvoi vers ditagil.com).
+
 ## [3.8.0] - 2026-12-10
 
 Commit `6116db3`. Approuvé par Gersom (carte de décision, 2026-12-10 15 h 27, heure de Toronto).
