@@ -617,3 +617,11 @@ a.pb-chip:hover img{opacity:.85}
 .coop .rr-help{background:#eef5ef;border:1px solid #d6e6d9}
 @media(max-width:640px){.coop .t-node{flex-direction:row;text-align:left;padding:12px;gap:12px}.coop .t-node img{width:60px;height:60px;margin:0}.coop .t-node{display:grid;grid-template-columns:60px 1fr;grid-template-rows:auto auto;column-gap:12px}.coop .t-node img{grid-row:1/3}.coop .t-node .t-r{align-self:end}.coop .t-node b{align-self:start}}
 @media(max-width:640px){.coop .t-kids{border-left-color:#d9c4a3}}
+.ca-tree{display:flex;flex-direction:column;align-items:center;margin:22px 0 6px}
+.ca-tree .t-root{position:relative}
+.ca-kids{width:100%;margin-top:44px;position:relative}
+.ca-kids::before{content:"";position:absolute;top:-22px;left:16.66%;right:16.66%;height:2px;background:#d9c4a3}
+.ca-kids>.rr{position:relative}
+.ca-kids>.rr::before{content:"";position:absolute;left:50%;top:-23px;width:2px;height:22px;background:#d9c4a3}
+.coop .t-root::after{background:#d9c4a3}
+@media(max-width:900px){.ca-tree{align-items:stretch}.ca-tree .t-root{text-align:center}.ca-tree .t-root::after{left:24px}.ca-kids{margin-top:22px;padding-left:24px;border-left:2px solid #d9c4a3;margin-left:24px;width:auto}.ca-kids::before{display:none}.ca-kids>.rr::before{left:-25px;top:40px;width:24px;height:2px}}

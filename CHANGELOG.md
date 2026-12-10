@@ -15,7 +15,7 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 - Page À propos, section du conseil, en style coop : ton chaleureux (« Les visages de votre conseil »), couleurs chaudes, cartes arrondies, une couleur par personne.
 ### Ajouté
 - « Nos valeurs » : 3 valeurs (Respect, Transparence, Sécurité) pour garder la case à la même hauteur que les autres.
-- Photos des membres du CA dans l'arbre (une seule fois), et photos du gérant d'immeuble et du gardien dans « L'équipe sur le terrain » (sans la mention « hors conseil »).
+- Conseil d'administration : l'arbre relie directement les 3 cartes de rôles, chacune avec la photo du membre (même présentation que le gérant et le gardien) ; et photos du gérant d'immeuble et du gardien dans « L'équipe sur le terrain » (sans la mention « hors conseil »).
 
 ## [3.7.0] - 2026-12-10
 
