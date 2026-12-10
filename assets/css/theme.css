@@ -417,3 +417,7 @@ main>.band:not(.bare):not(.pagehead)>.wrap,.pagehead .wrap{background:#fff;-webk
 .poweredby{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
 .pb-chip{display:inline-flex;background:#fff;border-radius:10px;padding:6px 12px}
 .pb-chip img{display:block;height:28px;width:auto}
+.brand .logo{width:48px;height:48px;flex:none;border-radius:12px}
+.brand .bname{display:flex;flex-direction:column;line-height:1.05}
+.brand .bname b{font:700 19px/1.05 var(--display);white-space:nowrap}
+@media(max-width:600px){.brand .logo{width:42px;height:42px}.brand .bname b{font-size:17px}}
