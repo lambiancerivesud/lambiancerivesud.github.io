@@ -9,6 +9,17 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.3.3] - 2026-12-10
+### Corrigé (QA visuel complet : 19 pages × ordinateur/mobile × FR/EN, axe-core WCAG AA = 0 violation)
+- Espaces insécables en français (« ? », « : », « 2 000 000 $ », « 8 h ») : plus de signe ou de chiffre seul en début de ligne.
+- Numéros de téléphone jamais coupés sur deux lignes.
+- Bouton ✕ de la recherche caché tant que la case est vide.
+- Mobile : lien « Tous les avis » de nouveau visible dans le carrousel ; pied de page sur deux colonnes, beaucoup plus court.
+- Services : vraies icônes à la place des « ? ».
+- Contact : titre en double remplacé par « Nous joindre ».
+- Organigramme aux couleurs du portail (fin de l'ancien doré) ; titre anglais corrigé.
+- Pied de page : version et date de mise à jour automatiques (au lieu du « 7 décembre » figé).
+
 ## [3.3.2] - 2026-12-10
 Commit `228be82`. Approuvé par Gersom (carte « Oui, publie »).
 ### Modifié

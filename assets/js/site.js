@@ -27,6 +27,7 @@ window.addEventListener('hashchange',flash);flash();
 /* Recherche dans tout le site */
 var q=document.getElementById('q');if(!q)return;
 var res=document.getElementById('qres'),clr=document.getElementById('qclear');
+function syncClr(){if(clr)clr.hidden=!q.value}syncClr();q.addEventListener('input',syncClr);if(clr)clr.addEventListener('click',function(){setTimeout(syncClr,0)});
 var norm=function(t){return t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()};
 var esc=function(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var SYN={'plainte':['plainte','signal','amende','complaint'],'cigarette':['cigarette','fumer','tabac','smok'],'amende':['amende','19.3.11','fine'],'registre':['registre','1070','document','register'],'fuite':['fuite','degat','akwa','leak'],'demenagement':['demenag','moving'],'urgence':['urgence','911','952','emergency'],'souris':['souris','rongeur','mice','rodent'],'location':['loue','locataire','1065','tenant','rent'],'loi':['art.','code civil','law']};
@@ -150,4 +151,12 @@ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: red
 document.documentElement.classList.add('js');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
 els.forEach(function(el){io.observe(el)});
+})();
+
+/* Typographie française : espaces insécables (« ? », « : », 2 000 000 $, numéros de téléphone) */
+(function(){
+var w=document.createTreeWalker(document.querySelector('main')||document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /SCRIPT|STYLE|TEXTAREA|CODE/.test(n.parentNode.nodeName)?2:1}});
+var n;while((n=w.nextNode())){var t=n.nodeValue,o=t;
+ t=t.replace(/ ([?!:;»])/g,' $1').replace(/« /g,'« ').replace(/(\d) (?=\d{3}\b)/g,'$1 ').replace(/(\d) \$/g,'$1 $').replace(/(\d) (h|%|min|Ko|Mo)\b/g,'$1 $2');
+ if(t!==o)n.nodeValue=t}
 })();

@@ -472,3 +472,29 @@ main>.band:not(.bare):not(.pagehead)>.wrap,.pagehead .wrap{background:#fff;-webk
 }
 @media(max-width:600px){.sb-tools .login-btn{display:none}.brand{gap:8px}.brand .bname b{font-size:16px}}
 @media(max-width:360px){.urg-btn span{display:none}}
+
+/* Version 3.3.3 : corrections QA visuel */
+p a[href^="tel:"],li a[href^="tel:"],td a[href^="tel:"]{white-space:nowrap}
+#qclear[hidden]{display:none!important}
+@media(max-width:600px){.car-nav .more{display:inline;font-size:14px}}
+.sv .q{background:#e6f0f2;color:#0f4c5c}
+.sv .q svg{display:block}
+@media(max-width:600px){
+ .sitefoot .fgrid{grid-template-columns:1fr 1fr;gap:18px 14px}
+ .sitefoot .fgrid>div:first-child{grid-column:1/-1}
+ .sitefoot .fgrid>div:nth-child(2){grid-column:1/-1}
+ .sitefoot .flinks li{margin:0 0 6px}
+ .sitefoot .legal p{font-size:12px}
+}
+/* Organigramme aux couleurs du portail */
+.okick{color:#0f4c5c;border-top:0;padding-top:0}
+.otitle{color:var(--ink)}
+.osub{border-bottom:1px solid rgba(20,35,43,.12)}
+.osec{color:#0f4c5c}
+.oc{background:#f4f7f7;border-color:rgba(20,35,43,.1)}
+.oc.pres{background:#e6f0f2;border-color:#9cc3cb}
+.oc img{border-color:#9cc3cb}
+.or{color:#0f4c5c}
+.olink{background:#9cc3cb}
+.oreq{border-color:#0f4c5c}
+@media(max-width:600px){.orow{grid-template-columns:1fr}}
