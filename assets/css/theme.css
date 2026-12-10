@@ -507,3 +507,25 @@ html{scroll-padding-top:calc(var(--sbh,96px) + 16px);scroll-padding-bottom:110px
 @media(min-width:1101px){.mainmenu ul{gap:4px 22px}}
 .rules-short .hours{display:block;font-weight:600}
 .rules-short strong{font-weight:800}
+
+/* Version 3.5 : photo unique, demandes et urgence, portail */
+.h3-photos.one{grid-template-columns:1fr}
+.h3-photos.one figure{border-radius:28px}
+@media(max-width:600px){.h3-photos.one{height:170px}}
+.urg-panel{background:#fff;border:2px solid #f3c2c2;border-radius:22px;padding:18px;margin-bottom:22px}
+.urg-panel h2{margin:0 0 12px;color:#9b1c1c;font-size:1.25rem}
+.urg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.urg-grid .urg-l{margin:0}
+@media(max-width:900px){.urg-grid{grid-template-columns:1fr}}
+.req-t{margin:4px 0 14px}
+.login-btn span{display:inline!important}
+.login-btn{padding:9px 14px!important}
+@media(max-width:600px){.sb-tools .login-btn{display:inline-flex}.login-btn{padding:0 12px!important;min-height:44px}}
+a.pb-chip:hover img{opacity:.85}
+.eng-grid{grid-template-columns:repeat(4,1fr)}
+.eng .values{margin:6px 0 0;gap:6px}
+.eng .values li{font-size:.85rem;padding:4px 11px;background:#fff}
+@media(max-width:1100px){.eng-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.eng-grid{grid-template-columns:1fr}}
+.login-btn .lb-s{display:none!important}
+@media(max-width:600px){.login-btn .lb-l{display:none!important}.login-btn .lb-s{display:inline!important}}

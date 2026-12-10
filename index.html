@@ -10,29 +10,28 @@ description: "Portail des résidents des 1470 et 1500, rue Palerme, Brossard : a
   <h1>{% include b.html fr="Bienvenue chez vous." en="Welcome home." %}</h1>
   <p class="h3-q" id="aide">{% include b.html fr="Comment pouvons-nous vous aider aujourd'hui ?" en="How can we help you today?" %}</p>
   <nav class="h3-actions" aria-labelledby="aide">
-   <a class="primary" href="{{ site.baseurl }}/signaler/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>{% include b.html fr="Demande de service" en="Service request" %}</a>
+   <a class="primary" href="{{ site.baseurl }}/signaler/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>{% include b.html fr="Demandes et urgence" en="Requests &amp; emergency" %}</a>
    <a class="" href="{{ site.baseurl }}/signaler/?type=demenagement"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>{% include b.html fr="Planifier un déménagement" en="Plan a move" %}</a>
    <a class="" href="{{ site.baseurl }}/reglements/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg>{% include b.html fr="Consulter les règlements" en="Read the rules" %}</a>
    <a class="" href="{{ site.baseurl }}/documents/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>{% include b.html fr="Demander un document" en="Get a document" %}</a>
   </nav>
   {% include searchbox.html compact=true %}
  </div>
- <div class="h3-photos">
-  <figure><img src="{{ site.baseurl }}/assets/pano-1500.jpg" alt="L'immeuble du 1500, rue Palerme" width="293" height="452" fetchpriority="high"><figcaption>1500</figcaption></figure>
-  <figure><img src="{{ site.baseurl }}/assets/pano-1470.jpg" alt="L'immeuble du 1470, rue Palerme" width="293" height="452" fetchpriority="high"><figcaption>1470</figcaption></figure>
+ <div class="h3-photos one">
+  <figure><img src="{{ site.baseurl }}/assets/pano-1500.jpg" alt="L'immeuble L'Ambiance Rive-Sud, rue Palerme, à Brossard" width="293" height="452" fetchpriority="high"></figure>
  </div>
 </div></section>
 <section class="band bare" aria-labelledby="avis"><div class="wrap">
  <div class="glass carousel reveal" aria-roledescription="carrousel">
   <div class="car-h">
-   <h2 id="avis">{% include b.html fr="Avis aux résidents" en="Notices to residents" %}</h2>
+   <h2 id="avis">{% include b.html fr="Nouvelles" en="News" %}</h2>
    <div class="car-nav">
-    <a class="more" href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Tous les avis" en="All notices" %}</a>
+    <a class="more" href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Toutes les nouvelles" en="All news" %}</a>
     <button type="button" class="car-btn" data-dir="-1" aria-label="Avis précédents / Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
     <button type="button" class="car-btn next" data-dir="1" aria-label="Avis suivants / Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
    </div>
   </div>
-  <ul class="car-track" tabindex="0" aria-label="Avis">
+  <ul class="car-track" tabindex="0" aria-label="Nouvelles">
   {% for p in site.posts limit:8 %}
    <li class="slide">
     {% if p.image %}<img src="{{ site.baseurl }}{{ p.image }}" alt="" loading="lazy">{% endif %}

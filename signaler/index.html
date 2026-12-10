@@ -1,15 +1,20 @@
 ---
-title: "Demande de service"
-title_en: "Service request"
-description: "Faire une demande de service au conseil d'administration : bris, fuite, bruit, garage, déménagement ou document."
+title: "Demandes et urgence"
+title_en: "Requests & emergency"
+description: "Urgences 24 h / 7 j et demandes au conseil d'administration : bris, fuite, bruit, garage, déménagement ou document."
 intro_fr: "Quelques minutes suffisent. Le conseil vous répond en 24 à 72 h, selon l'urgence."
 intro_en: "It only takes a few minutes. The Board replies within 24 to 72 hours, depending on urgency."
 ---
 <section class="band"><div class="wrap">
- <div class="alert" role="note">
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>
-  <p>{% include b.html fr="<b>Urgence (fuite active, inondation, personne coincée) ?</b> Appelez plutôt Arturo, notre gardien, au" en="<b>Emergency (active leak, flooding, someone stuck)?</b> Don't use this form: call Arturo at" %} <a href="tel:+15149521796">514-952-1796</a>, 24 h / 7 j. {% include b.html fr="Danger immédiat :" en="Immediate danger:" %} <a href="tel:911">911</a>.</p>
+ <div class="urg-panel" id="urgence" role="region" aria-labelledby="urg-t">
+  <h2 id="urg-t">{% include b.html fr="Urgence ? Appelez directement" en="Emergency? Call directly" %}</h2>
+  <div class="urg-grid">
+   <a class="urg-l red" href="tel:911"><span><b>{% include b.html fr="Appeler le 911" en="Call 911" %}</b><small>{% include b.html fr="Incendie, danger, urgence médicale" en="Fire, danger, medical emergency" %}</small></span><b>911</b></a>
+   <a class="urg-l dark" href="tel:+15149521796"><span><b>{% include b.html fr="Appeler le gardien" en="Call the caretaker" %}</b><small>{% include b.html fr="Fuite active, inondation, porte, ascenseur · 24 h / 7 j" en="Active leak, flooding, door, elevator · 24/7" %}</small></span><b>514-952-1796</b></a>
+   <a class="urg-l" href="tel:+18333202592"><span><b>{% include b.html fr="Alerte AKWA (valve fermée)" en="AKWA alert (valve closed)" %}</b><small>{% include b.html fr="Support AKWA" en="AKWA support" %}</small></span><b>1-833-320-2592</b></a>
+  </div>
  </div>
+ <h2 class="req-t">{% include b.html fr="Pas urgent ? Faites une demande" en="Not urgent? Make a request" %}</h2>
  <div class="report-grid">
  <form id="report" class="report" novalidate {% if site.form_endpoint != "" %}action="{{ site.form_endpoint }}" method="POST" enctype="multipart/form-data"{% endif %} data-mail="{{ site.email }}">
   <fieldset>

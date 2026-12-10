@@ -1,6 +1,6 @@
 # L'Ambiance Rive-Sud — Portail des résidents
 
-**Version du site : 3.4.0** · **Dernière mise à jour : 2026-12-10** · Site : https://lambiancerivesud.github.io
+**Version du site : 3.5.0** · **Dernière mise à jour : 2026-12-10** · Site : https://lambiancerivesud.github.io
 
 Site d'information des résidents des 1470 et 1500, rue Palerme, Brossard, pour le
 Syndicat des copropriétaires de L'Ambiance Rive-Sud. Bilingue (français d'abord, anglais
@@ -28,7 +28,7 @@ Historique complet : [CHANGELOG.md](CHANGELOG.md).
 2. Travailler sur une branche, jamais directement sur `main`.
 3. Respecter le ton : chaleureux, courtois, vocabulaire de portail de copropriété québécois. Pas de formulations sèches (« Choisissez votre situation », « Toute demande se fait par écrit »).
 4. Tout texte visible existe en français **et** en anglais.
-5. Une seule appellation par action (ex. « Demande de service »).
+5. Une seule appellation par action (ex. « Demandes et urgence »).
 6. Ne jamais mettre de clé secrète, mot de passe ou jeton dans le code.
 
 **QA (vérification avant fusion)**

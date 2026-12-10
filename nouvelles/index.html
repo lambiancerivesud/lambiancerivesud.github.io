@@ -1,6 +1,6 @@
 ---
-title: "Avis aux résidents"
-title_en: "Notices to residents"
+title: "Nouvelles"
+title_en: "News"
 intro_fr: "Les avis du conseil, les suivis de travaux et les infolettres mensuelles."
 intro_en: "Board announcements, work updates and the monthly newsletters."
 description: "Nouvelles et infolettres du Syndicat des copropriétaires de L'Ambiance Rive-Sud."
@@ -15,10 +15,10 @@ description: "Nouvelles et infolettres du Syndicat des copropriétaires de L'Amb
    <h2><a href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr=une.title en=une.title_en %}</a></h2>
    {% if une.summary_fr %}<p class="d">{% include b.html fr=une.summary_fr en=une.summary_en %}</p>{% endif %}
    {% include post-date.html date=une.date %}
-   <a class="btn" href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr="Lire l’avis" en="Read the notice" %}</a>
+   <a class="btn" href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr="Lire la nouvelle" en="Read more" %}</a>
   </div>
  </article>{% endif %}
- <h2 class="sub-h">{% include b.html fr="Avis précédents" en="Earlier notices" %}</h2>
+ <h2 class="sub-h">{% include b.html fr="Nouvelles précédentes" en="Earlier news" %}</h2>
  <div class="panel feed">
  {% for post in site.posts offset:1 %}{% include avis-item.html post=post %}{% endfor %}
  </div>

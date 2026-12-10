@@ -9,6 +9,16 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.5.0] - 2026-12-10
+### Modifié
+- Accueil : une seule photo d'immeuble au lieu des deux (1500 et 1470).
+- Bouton « Urgence » retiré de l'en-tête : l'action principale devient « Demandes et urgence » (bouton à droite, barre du bas « Demandes »). La page commence par les 3 numéros d'urgence (911, gardien, AKWA), puis le formulaire.
+- « Se connecter » devient « Portail Résident », qui mène au portail Kohabit (`portail_url: https://www.kohabit.ca/login`). Sur cellulaire, le bouton affiche « Portail » pour ne pas cacher le nom de l’immeuble.
+- Menu : ajout d'« Accueil » ; « Avis » devient « Nouvelles » (menu, barre du bas, accueil, page, éditeur).
+### Ajouté
+- Logo DITAGIL du pied de page cliquable vers ditagil.com.
+- « Notre engagement » : 4e case « Nos valeurs » (Respect, Transparence, Écoute, Sécurité, Entraide), sur l'accueil et la page Syndicat.
+
 ## [3.4.0] - 2026-12-10
 Commit `0a221c0`. Approuvé par Gersom (carte « Oui, publie »).
 ### Modifié
