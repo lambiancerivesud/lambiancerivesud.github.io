@@ -20,18 +20,20 @@
 <div id="app" lang-x="fr">
 <script>try{if(localStorage.getItem('lang')==='en'){document.getElementById('app').setAttribute('lang-x','en');document.documentElement.lang='en'}}catch(e){}</script>
 <a class="skip" href="#contenu">{% include b.html fr="Aller au contenu" en="Skip to content" %}</a>
-{% include urgent.html %}
 {% include nav.html %}
 <main id="contenu">
 {{ content }}
 </main>
+{% include tabbar.html %}
 <footer class="sitefoot band"><div class="wrap">
  <div class="fgrid">
   <div><b class="fbrand">L’Ambiance Rive-Sud</b><br>Syndicat des copropriétaires<br>1500, rue Palerme, bureau 105<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
   <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br>{% include b.html fr="Gardien :" en="Caretaker:" %} <a href="tel:+15149521796">514-952-1796</a><br>{% include b.html fr="Danger immédiat :" en="Immediate danger:" %} <a href="tel:911">911</a></div>
   <ul class="flinks">
-   <li><a href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Nouvelles" en="News" %}</a></li>
-   <li><a href="{{ site.baseurl }}/procedures/">{% include b.html fr="Vivre ici" en="Living here" %}</a></li>
+   <li><a href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Avis aux résidents" en="Notices" %}</a></li>
+   <li><a href="{{ site.baseurl }}/procedures/">{% include b.html fr="Guides pratiques" en="Practical guides" %}</a></li>
+   <li><a href="{{ site.baseurl }}/documents/">Documents</a></li>
+   <li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
    <li><a href="{{ site.baseurl }}/reglements/">{% include b.html fr="Règlements" en="Rules" %}</a></li>
    <li><a href="{{ site.baseurl }}/travaux/">{% include b.html fr="Travaux" en="Building work" %}</a></li>
    <li><a href="{{ site.baseurl }}/services/">{% include b.html fr="Services" en="Services" %}</a></li>

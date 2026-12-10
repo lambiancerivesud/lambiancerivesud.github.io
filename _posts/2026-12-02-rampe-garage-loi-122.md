@@ -1,4 +1,7 @@
 ---
+type_fr: "Travaux"
+type_en: "Building work"
+type_class: "hot"
 title: "Rampe du garage : chauffage remis en marche"
 title_en: "Garage ramp: heating back on"
 summary_fr: "Le serpentin chauffant percé lors du carottage est réparé, sans frais pour le syndicat. Les travaux reprendront au printemps."

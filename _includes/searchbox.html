@@ -1,6 +1,6 @@
-<div class="searchbox">
- <label for="q" class="sl">{% include b.html fr="Que cherchez-vous ?" en="What are you looking for?" %}</label>
- <div class="sbox"><input id="q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Ex. : déménagement, fuite, registre, balcon, animaux…"><button id="qclear" type="button" aria-label="Effacer / Clear">✕</button></div>
- <div class="chips"><button type="button" data-q="déménagement">déménagement</button><button type="button" data-q="fuite">fuite d'eau</button><button type="button" data-q="registre">registre</button><button type="button" data-q="balcon">balcon</button><button type="button" data-q="animaux">animaux</button></div>
+<div class="searchbox{% if include.compact %} compact{% endif %}" role="search">
+ <label for="q" class="sl">{% include b.html fr="Rechercher dans le portail" en="Search the portal" %}</label>
+ <div class="sbox"><input id="q" type="text" enterkeyhint="search" autocomplete="off" placeholder="Rechercher : déménagement, balcon, registre…"><button id="qclear" type="button" aria-label="Effacer / Clear">✕</button></div>
+{% unless include.compact %} <div class="chips"><button type="button" data-q="déménagement">déménagement</button><button type="button" data-q="fuite">fuite d'eau</button><button type="button" data-q="registre">registre</button><button type="button" data-q="balcon">balcon</button><button type="button" data-q="animaux">animaux</button></div>{% endunless %}
  <ol id="qres" class="qres" hidden></ol>
 </div>

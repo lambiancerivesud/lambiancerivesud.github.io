@@ -1,0 +1,12 @@
+{%- assign p = include.post -%}
+{%- assign m = p.date | date: "%-m" | minus: 1 -%}
+{%- assign mfr = "JANV.,FÉVR.,MARS,AVR.,MAI,JUIN,JUIL.,AOÛT,SEPT.,OCT.,NOV.,DÉC." | split: "," -%}
+<article class="avis">
+ <p class="avis-d" aria-hidden="true"><b>{{ p.date | date: "%-d" }}</b><span class="fr">{{ mfr[m] }}</span><span class="en">{{ p.date | date: "%b" | upcase }}</span></p>
+ <div>
+  {% if p.type_fr %}<p class="avis-t {{ p.type_class }}">{% include b.html fr=p.type_fr en=p.type_en %}</p>{% endif %}
+  <h3><a href="{{ site.baseurl }}{{ p.url }}">{% include b.html fr=p.title en=p.title_en %}</a></h3>
+  {% if p.summary_fr %}<p class="d">{% include b.html fr=p.summary_fr en=p.summary_en %}</p>{% endif %}
+  {% include post-date.html date=p.date %}
+ </div>
+</article>

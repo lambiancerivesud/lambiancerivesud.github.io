@@ -7,7 +7,7 @@ function setLang(l){
  try{localStorage.setItem('lang',l)}catch(e){}
  var f=document.getElementById('bfr'),e=document.getElementById('ben');
  if(f){f.setAttribute('aria-pressed',l==='fr');e.setAttribute('aria-pressed',l==='en')}
- var q=document.getElementById('q');if(q)q.placeholder=l==='en'?'E.g. moving, leak, register, balcony, pets…':'Ex. : déménagement, fuite, registre, balcon, animaux…';
+ var q=document.getElementById('q');if(q)q.placeholder=l==='en'?'Search: moving, balcony, register…':'Rechercher : déménagement, balcon, registre…';
 }
 var start='fr';try{if(localStorage.getItem('lang')==='en')start='en'}catch(e){}
 setLang(start);
@@ -103,4 +103,12 @@ f.addEventListener('submit',function(e){
  location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent('Signalement : '+cat+' ('+f.immeuble.value+')')+'&body='+encodeURIComponent(body);
 });
 var start=Date.now();
+})();
+
+/* Bouton Urgence : fenêtre avec les numéros */
+(function(){
+var d=document.getElementById('urgence'),b=document.querySelector('.urg-btn');if(!d||!b)return;
+b.addEventListener('click',function(){if(d.showModal)d.showModal();else location.href='tel:+15149521796'});
+d.querySelector('.urg-x').addEventListener('click',function(){d.close();b.focus()});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
 })();

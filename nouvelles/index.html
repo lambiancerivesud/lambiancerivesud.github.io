@@ -1,12 +1,11 @@
 ---
-title: "Nouvelles"
-title_en: "News"
-kicker_fr: "Du conseil d'administration"
-kicker_en: "From the Board"
-intro_fr: "Les annonces du conseil, les suivis de travaux et les infolettres mensuelles."
+title: "Avis aux résidents"
+title_en: "Notices to residents"
+intro_fr: "Les avis du conseil, les suivis de travaux et les infolettres mensuelles."
 intro_en: "Board announcements, work updates and the monthly newsletters."
 description: "Nouvelles et infolettres du Syndicat des copropriétaires de L'Ambiance Rive-Sud."
 ---
+
 {%- assign une = site.posts.first -%}
 <section class="band" aria-label="Nouvelles"><div class="wrap">
  {% if une %}<article class="feature">
@@ -16,12 +15,12 @@ description: "Nouvelles et infolettres du Syndicat des copropriétaires de L'Amb
    <h2><a href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr=une.title en=une.title_en %}</a></h2>
    {% if une.summary_fr %}<p class="d">{% include b.html fr=une.summary_fr en=une.summary_en %}</p>{% endif %}
    {% include post-date.html date=une.date %}
-   <a class="btn" href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr="Lire la nouvelle" en="Read the story" %}</a>
+   <a class="btn" href="{{ site.baseurl }}{{ une.url }}">{% include b.html fr="Lire l’avis" en="Read the notice" %}</a>
   </div>
  </article>{% endif %}
- <h2 class="sub-h">{% include b.html fr="Plus récentes" en="Most recent" %}</h2>
- <div class="nlist">
- {% for post in site.posts offset:1 %}{% include post-card.html post=post %}{% endfor %}
+ <h2 class="sub-h">{% include b.html fr="Avis précédents" en="Earlier notices" %}</h2>
+ <div class="panel feed">
+ {% for post in site.posts offset:1 %}{% include avis-item.html post=post %}{% endfor %}
  </div>
 </div></section>
 {% include sections/infolettres.html %}

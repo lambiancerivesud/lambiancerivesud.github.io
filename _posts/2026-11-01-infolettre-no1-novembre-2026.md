@@ -1,4 +1,6 @@
 ---
+type_fr: "Infolettre"
+type_en: "Newsletter"
 title: "Infolettre n° 1 — novembre 2026"
 title_en: "Newsletter No. 1 — November 2026"
 summary_fr: "Élagage, nouveaux conteneurs, souris, stationnement souterrain et Loi 122, salle d'entraînement réaménagée."

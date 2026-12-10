@@ -1,0 +1,3 @@
+# Bloc « À venir » de l'accueil. Modifier ou retirer les lignes au besoin.
+- { quand_fr: "Printemps 2027", quand_en: "Spring 2027", fr: "Reprise des travaux de la rampe du garage", en: "Garage ramp work resumes" }
+- { quand_fr: "À confirmer", quand_en: "To be confirmed", fr: "Entretien annuel de la génératrice", en: "Annual generator maintenance" }

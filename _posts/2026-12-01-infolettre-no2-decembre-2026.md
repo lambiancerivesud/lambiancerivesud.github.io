@@ -1,4 +1,6 @@
 ---
+type_fr: "Infolettre"
+type_en: "Newsletter"
 title: "Infolettre n° 2 — décembre 2026"
 title_en: "Newsletter No. 2 — December 2026"
 summary_fr: "Bilan de novembre : avertisseurs de fumée, AKWA, réparations à l'interne et assemblée spéciale du 2 décembre."
