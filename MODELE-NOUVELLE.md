@@ -1,4 +1,11 @@
-# Publier une nouvelle
+# Publier un avis
+
+**Méthode simple (recommandée)** : ouvrez https://app.pagescms.org, connectez-vous avec le courriel
+qui a reçu l'invitation, choisissez **Avis aux résidents → Ajouter**, remplissez les champs puis
+**Enregistrer**. Le site se met à jour seul en une ou deux minutes. Les questions fréquentes de
+l'accueil se modifient au même endroit.
+
+**Méthode GitHub (avancée)** :
 
 1. Sur GitHub, ouvrez le dossier `_posts`, puis **Add file → Create new file**.
 2. Nommez le fichier `AAAA-MM-JJ-titre-court.md`, par exemple `2027-01-15-deneigement.md`.

@@ -1,9 +1,9 @@
 ---
 title: "Demande de service"
 title_en: "Service request"
-description: "Signaler un problème dans l'immeuble au conseil d'administration : porte, ascenseur, fuite, bruit, garage."
-intro_fr: "Décrivez le problème en 2 minutes. Le conseil répond en 24 à 72 h selon l'importance."
-intro_en: "Describe the problem in 2 minutes. The Board replies within 24 to 72 hours depending on urgency."
+description: "Faire une demande de service au conseil d'administration : bris, fuite, bruit, garage, déménagement ou document."
+intro_fr: "Quelques minutes suffisent. Le conseil vous répond en 24 à 72 h, selon l'urgence."
+intro_en: "It only takes a few minutes. The Board replies within 24 to 72 hours, depending on urgency."
 ---
 <section class="band"><div class="wrap">
  <div class="alert" role="note">
@@ -13,28 +13,33 @@ intro_en: "Describe the problem in 2 minutes. The Board replies within 24 to 72 
  <div class="report-grid">
  <form id="report" class="report" novalidate {% if site.form_endpoint != "" %}action="{{ site.form_endpoint }}" method="POST" enctype="multipart/form-data"{% endif %} data-mail="{{ site.email }}">
   <fieldset>
-   <legend>{% include b.html fr="1. Type de demande" en="1. What is it about?" %}</legend>
+   <legend>{% include b.html fr="1. Type de demande" en="1. Type of request" %}</legend>
    <div class="cats">
     <label><input type="radio" name="categorie" value="Porte ou serrure" required> {% include b.html fr="Porte ou serrure" en="Door or lock" %}</label>
     <label><input type="radio" name="categorie" value="Ascenseur"> {% include b.html fr="Ascenseur" en="Elevator" %}</label>
     <label><input type="radio" name="categorie" value="Fuite ou humidité"> {% include b.html fr="Fuite ou humidité" en="Leak or damp" %}</label>
     <label><input type="radio" name="categorie" value="Bruit ou voisinage"> {% include b.html fr="Bruit ou voisinage" en="Noise or neighbours" %}</label>
     <label><input type="radio" name="categorie" value="Garage ou stationnement"> {% include b.html fr="Garage, stationnement" en="Garage, parking" %}</label>
+    <label><input type="radio" name="categorie" value="Déménagement"> {% include b.html fr="Déménagement (ascenseur)" en="Move (elevator)" %}</label>
+    <label><input type="radio" name="categorie" value="Document"> {% include b.html fr="Demande de document" en="Document request" %}</label>
     <label><input type="radio" name="categorie" value="Autre"> {% include b.html fr="Autre" en="Other" %}</label>
    </div>
-   <p class="err" id="err-categorie" hidden>{% include b.html fr="Veuillez indiquer le type de demande." en="Pick the type of problem." %}</p>
+   <p class="err" id="err-categorie" hidden>{% include b.html fr="Veuillez indiquer le type de demande." en="Please choose the type of request." %}</p>
   </fieldset>
   <div class="row2">
    <div class="field"><label for="immeuble">{% include b.html fr="2. Immeuble" en="2. Building" %}</label><select id="immeuble" name="immeuble"><option>1500, rue Palerme</option><option>1470, rue Palerme</option></select></div>
    <div class="field"><label for="endroit">{% include b.html fr="Endroit précis" en="Exact spot" %}</label><input id="endroit" name="endroit" maxlength="120" placeholder="Ex. : porte du garage, 3e étage"></div>
   </div>
+  <div class="field"><label for="date">{% include b.html fr="Date souhaitée (facultatif, ex. pour un déménagement)" en="Preferred date (optional, e.g. for a move)" %}</label><input id="date" name="date" type="date"></div>
   <div class="field">
-   <label for="description">{% include b.html fr="3. Description de la demande" en="3. Describe the problem" %}</label>
+   <label for="description">{% include b.html fr="3. Description de la demande" en="3. Describe your request" %}</label>
    <textarea id="description" name="description" rows="5" required minlength="20" maxlength="2000" aria-describedby="err-description"></textarea>
-   <p class="err" id="err-description" hidden>{% include b.html fr="Quelques mots de plus nous aideront à bien comprendre votre demande (20 caractères minimum)." en="Add a few words (at least 20 characters) so we understand the problem." %}</p>
+   <p class="err" id="err-description" hidden>{% include b.html fr="Quelques mots de plus nous aideront à bien comprendre votre demande (20 caractères minimum)." en="A few more words will help us understand your request (20 characters minimum)." %}</p>
   </div>
-  {% if site.form_endpoint != "" %}
+  {% if site.form_endpoint != "" and site.form_uploads %}
   <div class="field"><label for="photo">{% include b.html fr="4. Photo (facultatif, 5 Mo max.)" en="4. Photo (optional, 5 MB max.)" %}</label><input id="photo" name="photo" type="file" accept="image/*"></div>
+  {% elsif site.form_endpoint != "" %}
+  <p class="hint">{% include b.html fr="<b>4. Photo :</b> vous pourrez l'envoyer en réponse au courriel du conseil." en="<b>4. Photo:</b> you can send it in reply to the Board's email." %}</p>
   {% else %}
   <p class="hint">{% include b.html fr="<b>4. Photo :</b> vous pourrez la joindre au courriel qui s'ouvrira à l'envoi." en="<b>4. Photo:</b> you can attach it to the email that opens when you send." %}</p>
   {% endif %}
@@ -45,13 +50,19 @@ intro_en: "Describe the problem in 2 minutes. The Board replies within 24 to 72 
   <div class="hp" aria-hidden="true"><label for="site_web">Site web</label><input id="site_web" name="_gotcha" tabindex="-1" autocomplete="off"></div>
   <div class="submit-row">
    <p class="hint">{% include b.html fr="Protégé contre le pourriel. Vos données servent seulement à traiter la demande." en="Spam-protected. Your data is only used to handle the request." %} <a href="{{ site.baseurl }}/confidentialite/">{% include b.html fr="Confidentialité" en="Privacy" %}</a></p>
-   <button type="submit" class="cta big-cta">{% include b.html fr="Envoyer ma demande" en="Send to the Board" %}</button>
+   <button type="submit" class="cta big-cta">{% include b.html fr="Envoyer ma demande" en="Send my request" %}</button>
   </div>
-  <p class="ok-msg" id="report-ok" role="status" hidden>{% include b.html fr="Merci ! Votre courriel est prêt : il ne vous reste qu'à le vérifier et à l'envoyer." en="Thank you! Your email is ready: check it and press Send." %}</p>
+  <p class="ok-msg" id="report-sent" role="status" hidden>{% include b.html fr="<b>Merci !</b> Votre demande a bien été transmise au conseil. Vous recevrez une réponse par courriel." en="<b>Thank you!</b> Your request has been sent to the Board. You will get a reply by email." %}</p>
+  <div class="fallback" id="report-fallback" role="status" hidden>
+   <p id="fb-mail" hidden>{% include b.html fr="<b>Votre logiciel de courriel devrait s'ouvrir avec la demande prête à envoyer.</b> Rien ne s'est ouvert ? Copiez le message ci-dessous et envoyez-le à" en="<b>Your email app should open with the request ready to send.</b> Nothing opened? Copy the message below and send it to" %} <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+   <p id="fb-error" hidden>{% include b.html fr="<b>L'envoi n'a pas fonctionné.</b> Votre demande n'est pas perdue : copiez le message ci-dessous et envoyez-le à" en="<b>Sending failed.</b> Your request is not lost: copy the message below and send it to" %} <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+   <textarea id="fb-text" rows="7" readonly aria-label="Message à copier"></textarea>
+   <button type="button" class="btn" id="fb-copy">{% include b.html fr="Copier le message" en="Copy the message" %}</button>
+  </div>
  </form>
  <aside class="report-side">
   <div class="card">
-   <h2>{% include b.html fr="Suivi de votre demande" en="What happens next?" %}</h2>
+   <h2>{% include b.html fr="Suivi de votre demande" en="Tracking your request" %}</h2>
    <ol class="steps">
     <li>{% include b.html fr="<b>Accusé de réception</b> par courriel." en="<b>Acknowledgement</b> by email." %}</li>
     <li>{% include b.html fr="<b>Réponse du conseil</b> en 24 à 72 h selon l'importance." en="<b>Reply from the Board</b> within 24 to 72 hours." %}</li>

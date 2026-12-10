@@ -95,13 +95,31 @@ f.addEventListener('submit',function(e){
  if(f._gotcha.value){e.preventDefault();return}            /* robot : on ignore */
  if(Date.now()-start<3000){e.preventDefault();return}      /* envoyé trop vite : robot */
  if(!check()){e.preventDefault();return}
- if(f.getAttribute('action'))return;                        /* service externe configuré */
  e.preventDefault();
  var cat=f.querySelector('input[name=categorie]:checked').value;
- var body='Type : '+cat+'\nImmeuble : '+f.immeuble.value+'\nEndroit : '+f.endroit.value+'\n\n'+f.description.value.trim()+'\n\n— '+f.nom.value.trim()+' ('+f.courriel.value.trim()+')';
- document.getElementById('report-ok').hidden=false;
- location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent('Signalement : '+cat+' ('+f.immeuble.value+')')+'&body='+encodeURIComponent(body);
+ var body='Type : '+cat+'\nImmeuble : '+f.immeuble.value+'\nEndroit : '+f.endroit.value+(f.date.value?'\nDate souhaitée : '+f.date.value:'')+'\n\n'+f.description.value.trim()+'\n\n— '+f.nom.value.trim()+' ('+f.courriel.value.trim()+')';
+ var subject='Demande de service : '+cat+' ('+f.immeuble.value+')';
+ var fb=document.getElementById('report-fallback');
+ function fallback(mode){document.getElementById('fb-text').value='Objet : '+subject+'\n\n'+body;document.getElementById('fb-mail').hidden=mode!=='mail';document.getElementById('fb-error').hidden=mode!=='error';fb.hidden=false;fb.scrollIntoView({block:'nearest'})}
+ var btn=f.querySelector('button[type=submit]');
+ if(f.getAttribute('action')){                                /* Formspree configuré */
+  btn.disabled=true;
+  var data=new FormData(f);data.append('_subject',subject);
+  fetch(f.getAttribute('action'),{method:'POST',body:data,headers:{'Accept':'application/json'}})
+   .then(function(r){if(!r.ok)throw 0;f.reset();fb.hidden=true;document.getElementById('report-sent').hidden=false;document.getElementById('report-sent').scrollIntoView({block:'nearest'})})
+   .catch(function(){fallback('error')})
+   .then(function(){btn.disabled=false});
+  return;
+ }
+ fallback('mail');
+ location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
 });
+var cp=document.getElementById('fb-copy');
+if(cp)cp.addEventListener('click',function(){var t=document.getElementById('fb-text');t.select();
+ (navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(function(){document.execCommand('copy')});
+ cp.textContent=document.documentElement.lang==='en'?'Copied ✓':'Copié ✓'});
+var pre=new URLSearchParams(location.search).get('type');
+if(pre){var m={demenagement:'Déménagement',document:'Document'}[pre];var el=m&&f.querySelector('input[name=categorie][value="'+m+'"]');if(el)el.checked=true}
 var start=Date.now();
 })();
 

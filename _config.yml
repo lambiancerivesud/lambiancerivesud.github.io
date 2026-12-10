@@ -20,6 +20,8 @@ goatcounter: ""
 # vers l'adresse ci-dessus (aucun service externe). Pour recevoir les photos directement,
 # créer un formulaire gratuit sur formspree.io et coller ici son adresse, ex. "https://formspree.io/f/abcd1234".
 form_endpoint: ""
+# true seulement avec un plan Formspree payant (le plan gratuit refuse les photos jointes).
+form_uploads: false
 
 permalink: /nouvelles/:year/:month/:title/
 timezone: America/Toronto

@@ -1,0 +1,65 @@
+# Éditeur en ligne Pages CMS (app.pagescms.org) : le conseil publie sans toucher à GitHub.
+media:
+  - name: photos
+    label: Photos des avis
+    input: assets/news
+    output: /assets/news
+    extensions: [jpg, jpeg, png, webp]
+  - name: documents
+    label: Documents PDF
+    input: docs
+    output: /docs
+    extensions: [pdf]
+
+content:
+  - name: avis
+    label: Avis aux résidents
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, type_fr]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: "Titre (français)", type: string, required: true }
+      - { name: title_en, label: "Titre (anglais)", type: string }
+      - { name: date, label: "Date de publication", type: date }
+      - name: type_fr
+        label: "Étiquette (français)"
+        type: select
+        options: { values: [Avis, Infolettre, Travaux, Assemblée, Rappel, Sécurité] }
+      - name: type_en
+        label: "Étiquette (anglais)"
+        type: select
+        options: { values: [Notice, Newsletter, Building work, Meeting, Reminder, Safety] }
+      - name: type_class
+        label: "Mettre en évidence (étiquette orange)"
+        type: select
+        options: { values: [{ value: normal, label: Non }, { value: hot, label: Oui }] }
+      - { name: summary_fr, label: "Résumé en une phrase (français)", type: text }
+      - { name: summary_en, label: "Résumé en une phrase (anglais)", type: text }
+      - { name: image, label: "Photo (facultatif)", type: image, options: { media: photos } }
+      - { name: image_alt, label: "Description de la photo (obligatoire si photo)", type: string }
+      - { name: pdf, label: "PDF joint (facultatif)", type: file, options: { media: documents } }
+      - { name: body_fr, label: "Texte de l'avis (français)", type: rich-text }
+      - { name: body_en, label: "Texte de l'avis (anglais)", type: rich-text }
+      - name: body
+        label: "Contenu avancé (anciens avis, ne pas modifier)"
+        type: text
+      - { name: description, label: "Description pour les moteurs (facultatif)", type: string }
+
+  - name: faq
+    label: Questions fréquentes (accueil)
+    type: file
+    path: _data/faq.yml
+    list: true
+    fields:
+      - { name: q_fr, label: "Question (français)", type: string, required: true }
+      - { name: a_fr, label: "Réponse (français)", type: text, required: true }
+      - { name: q_en, label: "Question (anglais)", type: string }
+      - { name: a_en, label: "Réponse (anglais)", type: text }
+      - { name: url, label: "Lien « En savoir plus » (ex. /procedures/#demenagement)", type: string }
+
+settings:
+  content:
+    merge: true
