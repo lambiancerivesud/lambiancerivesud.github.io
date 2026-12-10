@@ -1,12 +1,12 @@
 # Questions fréquentes de l'accueil. Ajouter, retirer ou réordonner librement.
 - q_fr: "Comment réserver l'ascenseur pour un déménagement ?"
   q_en: "How do I book the elevator for a move?"
-  a_fr: "Écrivez au syndicat au moins 2 semaines d'avance et faites le dépôt de 500 $ (remis dans les 24 h s'il n'y a pas de dommage). C'est gratuit du lundi au vendredi, de 8 h à 16 h, en présence du gardien. Soir ou samedi : 60 $ l'heure, minimum 3 heures."
+  a_fr: "Il suffit d'écrire au syndicat au moins 2 semaines à l'avance. Un dépôt de 500 $ est demandé (remis dans les 24 h s'il n'y a pas de dommage). C'est gratuit du lundi au vendredi, de 8 h à 16 h, en présence du gardien. Soir ou samedi : 60 $ l'heure, minimum 3 heures."
   a_en: "Email the Syndicate at least 2 weeks ahead and leave the $500 deposit (refunded within 24 h if there is no damage). Free Monday to Friday, 8 AM to 4 PM, with the caretaker present. Evenings or Saturdays: $60 an hour, 3-hour minimum."
   url: /procedures/#demenagement
 - q_fr: "Quelles sont les heures permises pour des travaux ?"
   q_en: "When can I do renovation work?"
-  a_fr: "Du lundi au vendredi de 8 h à 18 h, et le samedi de 9 h à 13 h. Aucun travail le dimanche. Avisez le conseil avant de commencer ; la plomberie doit être faite par un entrepreneur RBQ."
+  a_fr: "Du lundi au vendredi de 8 h à 18 h, et le samedi de 9 h à 13 h. Aucun travail le dimanche. Merci d'informer le conseil avant de commencer ; la plomberie doit être faite par un entrepreneur RBQ."
   a_en: "Monday to Friday 8 AM to 6 PM, and Saturday 9 AM to 1 PM. No work on Sundays. Notify the Board before you start; plumbing must be done by an RBQ-licensed contractor."
   url: /procedures/#renovations
 - q_fr: "J'ai une fuite d'eau : que faire en premier ?"
@@ -16,11 +16,11 @@
   url: /procedures/#incident
 - q_fr: "Je loue mon unité : quelles démarches ?"
   q_en: "I rent out my unit: what do I need to do?"
-  a_fr: "Remettez les règlements à votre locataire et avisez le syndicat dans les 15 jours : nom du locataire, durée du bail et date de remise des règlements (Code civil, art. 1065)."
+  a_fr: "Remettez une copie des règlements à votre locataire et informez le syndicat dans les 15 jours : nom du locataire, durée du bail et date de remise des règlements (Code civil, art. 1065)."
   a_en: "Give the rules to your tenant and notify the Syndicate within 15 days: tenant's name, lease term and the date the rules were handed over (Civil Code, art. 1065)."
   url: /procedures/#location
 - q_fr: "Comment obtenir un procès-verbal ou le budget ?"
   q_en: "How do I get meeting minutes or the budget?"
-  a_fr: "Ces documents sont réservés aux copropriétaires. Faites une demande écrite au syndicat ; il vous indiquera comment les consulter."
+  a_fr: "Ces documents sont réservés aux copropriétaires. Écrivez-nous et nous vous indiquerons comment les consulter."
   a_en: "These documents are reserved for co-owners. Send a written request to the Syndicate; it will tell you how to consult them."
   url: /documents/#registre

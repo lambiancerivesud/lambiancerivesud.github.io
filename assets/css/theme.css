@@ -378,3 +378,18 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(236,240
 main>.band:not(.bare):not(.pagehead)>.wrap{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);border:1px solid rgba(255,255,255,.7);border-radius:28px;padding:clamp(18px,3vw,32px)}
 main>.band:not(.bare):not(.pagehead){padding-block:12px}
 .note,.workintro{color:#36464e}
+
+/* Version 3.1 : engagement + crédit */
+.engage h2{margin:.2em 0 .8em}
+.eng-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.eng{background:rgba(255,255,255,.55);border:1px solid rgba(20,35,43,.08);border-radius:16px;padding:16px 18px}
+.eng h3{margin:0 0 .4em;font-size:1.05rem;color:var(--teal,#0f5f5c)}
+.eng p{margin:0;line-height:1.55}
+.values{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 0}
+.values li{background:rgba(15,95,92,.1);color:#0f4f4c;border-radius:999px;padding:5px 14px;font-weight:600;font-size:.92rem}
+.lede{max-width:62ch;margin:-.3em 0 1em;color:#4a5a63}
+.poweredby{margin:14px 0 0;text-align:center;font-size:.85rem;color:#a9b7bf}
+.poweredby a{color:#cbd5da;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.poweredby a:hover b{text-decoration:underline}
+.pb-logo:empty{display:none}
+@media (max-width:900px){.eng-grid{grid-template-columns:1fr}}
