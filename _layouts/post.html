@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="post band"><div class="wrap narrow">
+ <p class="eyebrow"><a href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="← Toutes les nouvelles" en="← All news" %}</a></p>
+ {% include post-date.html date=page.date %}
+ <h1>{% include b.html fr=page.title en=page.title_en %}</h1>
+ {% if page.summary_fr %}<p class="lead">{% include b.html fr=page.summary_fr en=page.summary_en %}</p>{% endif %}
+ {% if page.image %}<img class="post-img" src="{{ site.baseurl }}{{ page.image }}" alt="{{ page.image_alt }}">{% endif %}
+ <div class="post-body">{{ content }}</div>
+ {% if page.pdf %}<p><a class="btn" href="{{ site.baseurl }}{{ page.pdf }}" target="_blank" rel="noopener">{% include b.html fr="Lire le PDF complet ↗" en="Read the full PDF ↗" %}</a></p>{% endif %}
+</div></article>

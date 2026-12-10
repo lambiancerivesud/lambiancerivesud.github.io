@@ -1,0 +1,9 @@
+{%- assign p = include.post -%}
+<a class="ncard" href="{{ site.baseurl }}{{ p.url }}">
+ {% if p.image %}<img src="{{ site.baseurl }}{{ p.image }}" alt="" loading="lazy">{% endif %}
+ <div>
+  {% include post-date.html date=p.date %}
+  <b>{% include b.html fr=p.title en=p.title_en %}</b>
+  {% if p.summary_fr %}<span class="d">{% include b.html fr=p.summary_fr en=p.summary_en %}</span>{% endif %}
+ </div>
+</a>

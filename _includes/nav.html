@@ -1,0 +1,23 @@
+<header class="sitebar">
+ <div class="sb-in">
+  <a class="brand" href="{{ site.baseurl }}/" aria-label="L'Ambiance Rive-Sud, accueil">
+   <img src="{{ site.baseurl }}/icon-192.png" alt="" width="36" height="36">
+   <span><b>L’Ambiance Rive-Sud</b><small>1470 · 1500, rue Palerme</small></span>
+  </a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mainmenu"><span aria-hidden="true">☰</span><span class="fr">Menu</span><span class="en">Menu</span></button>
+  <nav id="mainmenu" class="mainmenu" aria-label="Menu principal / Main menu">
+   <ul>
+   {%- for item in site.data.nav %}
+    {%- assign active = false %}
+    {%- if item.url == "/" and page.url == "/" %}{% assign active = true %}{% elsif item.url != "/" and page.url contains item.url %}{% assign active = true %}{% endif %}
+    <li><a href="{{ site.baseurl }}{{ item.url }}"{% if active %} aria-current="page"{% endif %}>{% include b.html fr=item.fr en=item.en %}</a></li>
+   {%- endfor %}
+   </ul>
+   <div class="sb-tools">
+    <a class="search-ico" href="{{ site.baseurl }}/recherche/" aria-label="Recherche / Search"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+    <div class="lang" role="group" aria-label="Langue / Language"><button id="bfr" type="button" aria-pressed="true" lang="fr">FR</button><button id="ben" type="button" aria-pressed="false" lang="en">EN</button></div>
+    <a class="cta" href="{{ site.baseurl }}/procedures/#signalement">{% include b.html fr="Signaler un problème" en="Report a problem" %}</a>
+   </div>
+  </nav>
+ </div>
+</header>

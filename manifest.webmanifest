@@ -1,7 +1,7 @@
 {
   "name": "L'Ambiance Rive-Sud — Infos résidents",
   "short_name": "Ambiance RS",
-  "description": "Règlements, procédures, urgences et infolettres des 1470 et 1500, rue Palerme, Brossard.",
+  "description": "Nouvelles, règlements, procédures et urgences des 1470 et 1500, rue Palerme, Brossard.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,16 @@
   "theme_color": "#102d49",
   "lang": "fr-CA",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

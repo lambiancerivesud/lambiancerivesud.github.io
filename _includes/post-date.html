@@ -1,0 +1,4 @@
+{%- assign d = include.date -%}
+{%- assign m = d | date: "%-m" | minus: 1 -%}
+{%- assign mfr = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+<p class="pdate"><time datetime="{{ d | date: '%Y-%m-%d' }}"><span class="fr">{{ d | date: "%-d" }} {{ mfr[m] }} {{ d | date: "%Y" }}</span><span class="en">{{ d | date: "%B %-d, %Y" }}</span></time></p>

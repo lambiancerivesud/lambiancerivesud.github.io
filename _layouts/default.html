@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{% unless site.indexable %}<meta name="robots" content="noindex">{% endunless %}
+{% seo %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/site.css">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/layout.css">
+<link rel="manifest" href="{{ site.baseurl }}/manifest.webmanifest">
+<link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.png">
+<link rel="icon" href="{{ site.baseurl }}/favicon.png">
+<meta name="theme-color" content="#102d49">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ambiance RS">
+</head>
+<body data-base="{{ site.baseurl }}">
+<div id="app" lang-x="fr">
+<script>try{if(localStorage.getItem('lang')==='en'){document.getElementById('app').setAttribute('lang-x','en');document.documentElement.lang='en'}}catch(e){}</script>
+<a class="skip" href="#contenu">{% include b.html fr="Aller au contenu" en="Skip to content" %}</a>
+{% include urgent.html %}
+{% include nav.html %}
+<main id="contenu">
+{{ content }}
+</main>
+<footer class="sitefoot band"><div class="wrap">
+ <div class="fgrid">
+  <div><b>Syndicat des copropriétaires de L'Ambiance Rive-Sud</b><br>1500, rue Palerme, bureau 105<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+  <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br><a href="tel:+15149521796">514-952-1796</a><br><a href="tel:911">911</a></div>
+  <ul class="flinks">
+   <li><a href="{{ site.baseurl }}/confidentialite/">{% include b.html fr="Politique de confidentialité" en="Privacy policy" %}</a></li>
+   <li><a href="{{ site.baseurl }}/conditions/">{% include b.html fr="Conditions d'utilisation" en="Terms of use" %}</a></li>
+   <li><a href="{{ site.baseurl }}/contact/#app-install">{% include b.html fr="Installer sur votre téléphone" en="Install on your phone" %}</a></li>
+  </ul>
+ </div>
+ {% include footer-legal.html %}
+</div></footer>
+</div>
+<script src="{{ site.baseurl }}/assets/js/site.js"></script>
+{% if site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
+</body>
+</html>

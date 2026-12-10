@@ -1,0 +1,32 @@
+# L'Ambiance Rive-Sud — site d'information des résidents
+title: "L'Ambiance Rive-Sud"
+description: "Infos résidents du Syndicat des copropriétaires de L'Ambiance Rive-Sud, 1470 et 1500, rue Palerme, Brossard : nouvelles, règlements, procédures et urgences."
+lang: fr_CA
+locale: fr_CA
+email: lambiancerivesud@gmail.com
+logo: /icon-512.png
+image: /assets/og-image.jpg
+# url et baseurl sont remplis automatiquement par GitHub Pages.
+
+# false = le site reste hors des moteurs de recherche (comme l'ancien site).
+# Mettre true pour qu'il apparaisse dans Google.
+indexable: false
+
+# Mesure d'audience sans cookies (GoatCounter). Créer un compte gratuit sur
+# goatcounter.com puis mettre ici le code choisi, ex. "ambiancers". Vide = désactivé.
+goatcounter: ""
+
+permalink: /nouvelles/:year/:month/:title/
+timezone: America/Toronto
+markdown: kramdown
+kramdown:
+  parse_block_html: true
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page, image: /assets/og-image.jpg }
+exclude: [README.md, MODELE-NOUVELLE.md, Gemfile, Gemfile.lock, vendor, .github, tools]

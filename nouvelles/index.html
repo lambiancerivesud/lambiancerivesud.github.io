@@ -1,0 +1,15 @@
+---
+title: "Nouvelles"
+title_en: "News"
+kicker_fr: "Du conseil d'administration"
+kicker_en: "From the Board"
+intro_fr: "Les annonces du conseil, les suivis de travaux et les infolettres mensuelles."
+intro_en: "Board announcements, work updates and the monthly newsletters."
+description: "Nouvelles et infolettres du Syndicat des copropriétaires de L'Ambiance Rive-Sud."
+---
+<section class="band" aria-label="Nouvelles"><div class="wrap">
+ <div class="nlist">
+ {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+ </div>
+</div></section>
+{% include sections/infolettres.html %}
