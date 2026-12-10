@@ -10,6 +10,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.3.1] - 2026-12-10
+Commit `521fd91`. Approuvé par Gersom (carte « Oui, pousse sur main »).
 ### Ajouté
 - README avec la version du site, le processus QE/QA et les règles avant fusion.
 - `CHANGELOG.md` (ce fichier), `CLAUDE.md` et le script `tools/qa.py`.
