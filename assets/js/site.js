@@ -160,3 +160,11 @@ var n;while((n=w.nextNode())){var t=n.nodeValue,o=t;
  t=t.replace(/ ([?!:;»])/g,' $1').replace(/« /g,'« ').replace(/(\d) (?=\d{3}\b)/g,'$1 ').replace(/(\d) \$/g,'$1 $').replace(/(\d) (h|%|min|Ko|Mo)\b/g,'$1 $2');
  if(t!==o)n.nodeValue=t}
 })();
+
+/* Hauteur réelle de l'en-tête flottant, pour les ancres (#balcons, #demenagement…) */
+(function(){
+var h=document.querySelector('.sitebar');if(!h)return;
+function set(){var r=h.getBoundingClientRect();document.documentElement.style.setProperty('--sbh',Math.ceil(r.bottom>0?r.bottom:r.height)+'px')}
+set();addEventListener('resize',set);
+if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)setTimeout(function(){t.scrollIntoView()},60)}
+})();

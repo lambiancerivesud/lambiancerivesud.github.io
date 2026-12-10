@@ -498,3 +498,6 @@ p a[href^="tel:"],li a[href^="tel:"],td a[href^="tel:"]{white-space:nowrap}
 .olink{background:#9cc3cb}
 .oreq{border-color:#0f4c5c}
 @media(max-width:600px){.orow{grid-template-columns:1fr}}
+/* Ancres : le titre visé s'arrête sous l'en-tête flottant, pas dessous */
+html{scroll-padding-top:calc(var(--sbh,96px) + 16px);scroll-padding-bottom:110px}
+[id]{scroll-margin-top:0}
