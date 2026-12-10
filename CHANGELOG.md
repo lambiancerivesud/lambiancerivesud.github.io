@@ -1,0 +1,57 @@
+# Journal des changements
+
+Toutes les modifications du site sont notées ici, **la plus récente en haut**.
+Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJEUR.MINEUR.CORRECTIF`.
+
+- **MAJEUR** : nouveau design ou nouvelle structure du site.
+- **MINEUR** : nouvelle section, nouvelle page ou nouvelle fonction.
+- **CORRECTIF** : texte, correction, petit ajustement.
+
+Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
+
+## [3.3.1] - 2026-12-10
+### Ajouté
+- README avec la version du site, le processus QE/QA et les règles avant fusion.
+- `CHANGELOG.md` (ce fichier), `CLAUDE.md` et le script `tools/qa.py`.
+- `version` dans `_config.yml`.
+
+## [3.3.0] - 2026-12-10
+Commit `6e11a94`. Approuvé par Gersom (carte « Oui, publie »).
+### Ajouté
+- Photo des deux immeubles en tête de l'accueil, aussi sur mobile, avec léger zoom lent.
+- Animations douces (apparition au défilement, survol des boutons), coupées si « mouvement réduit ».
+- Section « Bien-être et vie en copropriété » (salle d'entraînement, bon voisinage, sécurité, environnement, bénévolat).
+- Portail des résidents : bouton « Se connecter » dans l'en-tête, bandeau sur l'accueil, page `/portail/` (lien `portail_url` dans `_config.yml`, vide = « Bientôt disponible »).
+
+## [3.2.0] - 2026-12-10
+Commit `26cd7f6`. Approuvé par Gersom (« publie »).
+### Modifié
+- Panneaux blancs opaques à la place du verre transparent (lisibilité, contraste).
+- Mobile : les 4 actions visibles au premier écran, rien caché sous la barre du bas.
+- Un seul nom pour l'action principale : « Demande de service ».
+- « Réserver un déménagement » devient « Planifier un déménagement » (vraie demande avec date souhaitée).
+- En-tête : logo L'Ambiance Rive-Sud et nom sur deux lignes.
+- Pied de page : logo DITAGIL Solutions agiles fondu dans le fond.
+### Ajouté
+- Formulaire : envoi Formspree prêt (`form_endpoint`) et message de secours à copier si le courriel ne s'ouvre pas.
+- Éditeur en ligne Pages CMS (`.pages.yml`) pour les avis et la FAQ, sans compte GitHub.
+
+## [3.1.0] - 2026-12-10
+Commit `d000c76`. Approuvé par Gersom (« commit push et merge »).
+### Modifié
+- Ton chaleureux et vocabulaire de portail de copropriété sur tout le site (« Guides du résident », « Bon voisinage », « Le syndicat »).
+### Ajouté
+- Bloc « Notre engagement envers vous » : vision, mission, bien-être, valeurs (proposition à valider par le CA).
+- « Site propulsé par DITAGIL » dans le pied de page.
+
+## [3.0.0] - 2026-12-10
+Commit `e82cc6c`. Design « verre dépoli » : accueil « Comment pouvons-nous vous aider aujourd'hui ? », carrousel des avis, FAQ, règlements en bref.
+
+## [2.0.0] - 2026-12-10
+Commit `1c2be3a`. Design « portail des résidents » : bouton Urgence, services en ligne, avis datés, barre d'onglets mobile. Checklist web 20 points appliquée.
+
+## [1.0.0] - 2026-12-10
+Commit `d1cb2fd`. Nouveau design : menu à 5 entrées, accueil par tâches, page Signaler un problème.
+
+## [0.1.0] - avant décembre 2026
+Site d'origine (page unique), puis refonte Jekyll multipage (PR #1).
