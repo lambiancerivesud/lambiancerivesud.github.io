@@ -9,6 +9,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.6.1] - 2026-12-10
+### Modifié
+- Accueil : le bloc « Bienvenue chez vous » ne chevauche plus la photo ; il est placé juste en dessous pour laisser la photo entièrement visible (ordinateur et mobile).
+
 ## [3.6.0] - 2026-12-10
 
 Commit `68c8c36`. Approuvé par Gersom (carte de décision, 2026-12-10 15 h 02, heure de Toronto).

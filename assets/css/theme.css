@@ -555,3 +555,7 @@ a.pb-chip:hover img{opacity:.85}
 .h3-actions a .ph-dot svg{display:block!important}
 @media(min-width:1101px){.mainmenu ul{gap:4px 14px}.mainmenu ul a{font-size:15px}.sb-tools{gap:8px}.ph-dot{width:26px;height:26px}.cta.urg-cta{padding:0 16px 0 6px}.login-btn{padding:9px 12px!important}}
 @media(min-width:1101px) and (max-width:1260px){.login-btn .lb-l{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.login-btn{padding:9px!important;min-width:44px;justify-content:center}}
+/* v3.6.1 : la boîte ne chevauche plus la photo */
+.h4-grid{margin:20px auto 0;max-width:none;padding:0}
+@media(max-width:600px){.h4-grid{margin-top:14px;padding:0}}
+.h4-photo::after{background:radial-gradient(130% 100% at 50% 40%,transparent 65%,rgba(8,24,40,.18) 100%)}
