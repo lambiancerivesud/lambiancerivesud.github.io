@@ -49,7 +49,7 @@ content:
       - { name: description, label: "Description pour les moteurs (facultatif)", type: string }
 
   - name: faq
-    label: Questions fréquentes (accueil)
+    label: Bon à savoir (questions de l'accueil)
     type: file
     path: _data/faq.yml
     list: true

@@ -501,3 +501,9 @@ p a[href^="tel:"],li a[href^="tel:"],td a[href^="tel:"]{white-space:nowrap}
 /* Ancres : le titre visé s'arrête sous l'en-tête flottant, pas dessous */
 html{scroll-padding-top:calc(var(--sbh,96px) + 16px);scroll-padding-bottom:110px}
 [id]{scroll-margin-top:0}
+/* Menu : jamais de mots collés */
+.mainmenu ul li{flex:none}
+.mainmenu ul a{white-space:nowrap}
+@media(min-width:1101px){.mainmenu ul{gap:4px 22px}}
+.rules-short .hours{display:block;font-weight:600}
+.rules-short strong{font-weight:800}

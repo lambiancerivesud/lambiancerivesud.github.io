@@ -49,7 +49,7 @@ description: "Portail des résidents des 1470 et 1500, rue Palerme, Brossard : a
 </div></section>
 <section class="band bare" aria-label="FAQ"><div class="wrap faq-grid">
  <div class="glass pad faq">
-  <h2>{% include b.html fr="Questions fréquentes" en="Frequently asked questions" %}</h2>
+  <h2>{% include b.html fr="Bon à savoir" en="Good to know" %}</h2>
   {% for f in site.data.faq %}
   <details{% if forloop.first %} open{% endif %}>
    <summary>{% include b.html fr=f.q_fr en=f.q_en %}</summary>
@@ -58,12 +58,12 @@ description: "Portail des résidents des 1470 et 1500, rue Palerme, Brossard : a
   {% endfor %}
  </div>
  <div class="glass pad rules-short">
-  <h2>{% include b.html fr="Règlements en bref" en="Rules at a glance" %}</h2>
+  <h2>{% include b.html fr="Rappels importants" en="Important reminders" %}</h2>
   <ul>
-   <li><b>A</b>{% include b.html fr="Assurance responsabilité de 2 000 000 $ obligatoire." en="$2,000,000 liability insurance required." %}</li>
-   <li><b>A</b>{% include b.html fr="Travaux : lun. au ven. 8 h à 18 h, sam. 9 h à 13 h." en="Work: Mon to Fri 8 AM to 6 PM, Sat 9 AM to 1 PM." %}</li>
+   <li><b>A</b>{% include b.html fr="Assurance responsabilité de <strong>2 000 000 $</strong> obligatoire." en="<strong>$2,000,000</strong> liability insurance required." %}</li>
+   <li><b>A</b><span>{% include b.html fr="Travaux permis seulement :" en="Work allowed only:" %}<span class="hours">{% include b.html fr="lun. au ven. : 8 h à 18 h" en="Mon to Fri: 8 AM to 6 PM" %}</span><span class="hours">{% include b.html fr="sam. : 9 h à 13 h" en="Sat: 9 AM to 1 PM" %}</span></span></li>
    <li><b>B</b>{% include b.html fr="Balcons : pas de séchage de linge ni d'entreposage." en="Balconies: no laundry drying or storage." %}</li>
-   <li><b>C</b>{% include b.html fr="Animaux tenus en laisse ; merci de ramasser leurs besoins." en="Pets on a leash, waste picked up." %}</li>
+   <li><b>C</b>{% include b.html fr="Animaux tenus en laisse ; merci de ramasser leurs besoins." en="Pets on a leash; please pick up after them." %}</li>
    <li><b>F</b>{% include b.html fr="Location : informer le syndicat dans les 15 jours." en="Renting out: notify the Syndicate within 15 days." %}</li>
   </ul>
   <a class="btn" href="{{ site.baseurl }}/reglements/">{% include b.html fr="Tous les règlements" en="All the rules" %}</a>

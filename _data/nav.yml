@@ -1,6 +1,5 @@
-# Barre de menu : 5 entrées, termes des portails de résidents. « also » = pages rattachées.
+# Barre de menu : 4 entrées, termes des portails de résidents. « also » = pages rattachées.
 - { url: /nouvelles/, fr: Avis, en: Notices }
 - { url: /procedures/, fr: Guides, en: Guides, also: [/services/] }
-- { url: /reglements/, fr: Règlements, en: Rules }
-- { url: /documents/, fr: Documents, en: Documents }
-- { url: /conseil/, fr: Le syndicat, en: The Syndicate, also: [/travaux/, /plaintes/, /contact/] }
+- { url: /documents/, fr: "Règles &amp; Docs", en: "Rules &amp; Docs", also: [/reglements/] }
+- { url: /conseil/, fr: Syndicat, en: Syndicate, also: [/travaux/, /plaintes/, /contact/] }
