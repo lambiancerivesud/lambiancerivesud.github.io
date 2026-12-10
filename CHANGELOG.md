@@ -14,7 +14,7 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 - « Gestionnaire » devient « Gérant d'immeuble » (organigramme, rôles, politique de confidentialité).
 - Page À propos, section du conseil, en style coop : ton chaleureux (« Les visages de votre conseil »), couleurs chaudes, cartes arrondies, une couleur par personne.
 ### Ajouté
-- Photos des membres du CA dans l'arbre et dans « Rôles et responsabilités », et photos du gérant d'immeuble et du gardien dans « L'équipe sur le terrain ».
+- Photos des membres du CA dans l'arbre et dans « Rôles et responsabilités », et photos du gérant d'immeuble et du gardien dans « L'équipe sur le terrain » (sans la mention « hors conseil »).
 
 ## [3.7.0] - 2026-12-10
 
