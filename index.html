@@ -5,15 +5,27 @@ title_en: "Home"
 description: "Nouvelles, règlements, procédures et urgences pour les résidents des 1470 et 1500, rue Palerme, Brossard."
 ---
 {% include hero.html %}
-{% include sections/search.html %}
 {% include sections/quick.html %}
-<section class="band soft" aria-labelledby="dernieres"><div class="wrap">
+<section class="band newsband" aria-labelledby="dernieres"><div class="wrap">
  <div class="sechead">
-  <div><p class="eyebrow">{% include b.html fr="Du conseil d'administration" en="From the Board" %}</p>
-  <h2 id="dernieres">{% include b.html fr="Dernières nouvelles" en="Latest news" %}</h2></div>
-  <a class="more" href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Toutes les nouvelles →" en="All news →" %}</a>
+  <h2 id="dernieres">{% include b.html fr="Dernières nouvelles" en="Latest news" %}</h2>
+  <a class="more" href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Toutes les nouvelles" en="All news" %}</a>
  </div>
- <div class="nlist">
+ <div class="ngrid">
  {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
  </div>
 </div></section>
+<section class="band team" aria-labelledby="qui"><div class="wrap team-grid">
+ <div class="team-intro">
+  <h2 id="qui">{% include b.html fr="Qui s'occupe de l'immeuble ?" en="Who looks after the building?" %}</h2>
+  <p>{% include b.html fr="Un conseil d'administration bénévole de trois personnes, avec un gestionnaire et un gardien sur place." en="A volunteer Board of three people, with a manager and an on-site caretaker." %}</p>
+  <a class="more" href="{{ site.baseurl }}/conseil/">{% include b.html fr="Voir le rôle de chacun" en="See who does what" %}</a>
+ </div>
+ <ul class="people">
+  <li><img src="{{ site.baseurl }}/assets/steeve.jpg" alt="" width="360" height="360" loading="lazy"><b>Steeve Joseph</b><span>{% include b.html fr="Présidence" en="President" %}</span></li>
+  <li><img src="{{ site.baseurl }}/assets/sia.jpg" alt="" width="360" height="360" loading="lazy"><b>Sia Liolios</b><span>{% include b.html fr="Vice-présidence et secrétariat" en="Vice-President and Secretary" %}</span></li>
+  <li><img src="{{ site.baseurl }}/assets/azadeh.jpg" alt="" width="360" height="360" loading="lazy"><b>Azadeh Sattari</b><span>{% include b.html fr="Trésorerie" en="Treasurer" %}</span></li>
+  <li><img src="{{ site.baseurl }}/assets/arturo.jpg" alt="" width="360" height="360" loading="lazy"><b>Arturo Zumeta Morales</b><span>{% include b.html fr="Gardien d'immeuble" en="Caretaker" %}</span></li>
+ </ul>
+</div></section>
+{% include ctaband.html %}

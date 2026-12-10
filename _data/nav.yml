@@ -1,10 +1,6 @@
-# Barre de menu : ordre des liens
-- { url: /, fr: Accueil, en: Home }
+# Barre de menu : 5 entrées. « also » = pages rattachées (soulignent l'entrée active).
 - { url: /nouvelles/, fr: Nouvelles, en: News }
-- { url: /travaux/, fr: Travaux, en: Building work }
+- { url: /procedures/, fr: Vivre ici, en: Living here, also: [/services/] }
 - { url: /reglements/, fr: Règlements, en: Rules }
-- { url: /procedures/, fr: Vivre ici, en: Living here }
-- { url: /plaintes/, fr: Plaintes, en: Complaints }
-- { url: /services/, fr: Services, en: Services }
-- { url: /conseil/, fr: Le conseil, en: The Board }
+- { url: /conseil/, fr: Le syndicat, en: The Syndicate, also: [/travaux/, /plaintes/] }
 - { url: /contact/, fr: Contact, en: Contact }

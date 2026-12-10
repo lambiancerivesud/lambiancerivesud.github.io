@@ -75,3 +75,32 @@ clr.onclick=function(){q.value='';run();q.focus()};
 document.querySelectorAll('.chips button').forEach(function(b){b.onclick=function(){q.value=b.dataset.q;run()}});
 var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}
 })();
+
+/* Formulaire « Signaler un problème » : validation, anti-pourriel, envoi */
+(function(){
+var f=document.getElementById('report');if(!f)return;
+function show(id,bad){var e=document.getElementById('err-'+id);if(e)e.hidden=!bad;var i=document.getElementById(id);if(i)i.setAttribute('aria-invalid',bad?'true':'false');return bad}
+function check(){
+ var bad=false,first=null;
+ var cat=f.querySelector('input[name=categorie]:checked');
+ if(show('categorie',!cat)){bad=true;first=first||f.querySelector('input[name=categorie]')}
+ var d=f.description.value.trim();if(show('description',d.length<20)){bad=true;first=first||f.description}
+ if(show('nom',f.nom.value.trim().length<2)){bad=true;first=first||f.nom}
+ if(show('courriel',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.courriel.value.trim()))){bad=true;first=first||f.courriel}
+ if(first)first.focus();
+ return !bad;
+}
+['description','nom','courriel'].forEach(function(id){f[id].addEventListener('blur',function(){if(f[id].value)check()})});
+f.addEventListener('submit',function(e){
+ if(f._gotcha.value){e.preventDefault();return}            /* robot : on ignore */
+ if(Date.now()-start<3000){e.preventDefault();return}      /* envoyé trop vite : robot */
+ if(!check()){e.preventDefault();return}
+ if(f.getAttribute('action'))return;                        /* service externe configuré */
+ e.preventDefault();
+ var cat=f.querySelector('input[name=categorie]:checked').value;
+ var body='Type : '+cat+'\nImmeuble : '+f.immeuble.value+'\nEndroit : '+f.endroit.value+'\n\n'+f.description.value.trim()+'\n\n— '+f.nom.value.trim()+' ('+f.courriel.value.trim()+')';
+ document.getElementById('report-ok').hidden=false;
+ location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent('Signalement : '+cat+' ('+f.immeuble.value+')')+'&body='+encodeURIComponent(body);
+});
+var start=Date.now();
+})();

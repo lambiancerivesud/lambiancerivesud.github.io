@@ -7,10 +7,12 @@
 {% seo %}
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/site.css">
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/layout.css">
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/theme.css">
+<link rel="preload" href="{{ site.baseurl }}/assets/fonts/publicsans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="{{ site.baseurl }}/manifest.webmanifest">
 <link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.png">
 <link rel="icon" href="{{ site.baseurl }}/favicon.png">
-<meta name="theme-color" content="#102d49">
+<meta name="theme-color" content="#14232b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Ambiance RS">
 </head>
@@ -25,9 +27,18 @@
 </main>
 <footer class="sitefoot band"><div class="wrap">
  <div class="fgrid">
-  <div><b>Syndicat des copropriétaires de L'Ambiance Rive-Sud</b><br>1500, rue Palerme, bureau 105<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-  <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br><a href="tel:+15149521796">514-952-1796</a><br><a href="tel:911">911</a></div>
+  <div><b class="fbrand">L’Ambiance Rive-Sud</b><br>Syndicat des copropriétaires<br>1500, rue Palerme, bureau 105<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+  <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br>{% include b.html fr="Gardien :" en="Caretaker:" %} <a href="tel:+15149521796">514-952-1796</a><br>{% include b.html fr="Danger immédiat :" en="Immediate danger:" %} <a href="tel:911">911</a></div>
   <ul class="flinks">
+   <li><a href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Nouvelles" en="News" %}</a></li>
+   <li><a href="{{ site.baseurl }}/procedures/">{% include b.html fr="Vivre ici" en="Living here" %}</a></li>
+   <li><a href="{{ site.baseurl }}/reglements/">{% include b.html fr="Règlements" en="Rules" %}</a></li>
+   <li><a href="{{ site.baseurl }}/travaux/">{% include b.html fr="Travaux" en="Building work" %}</a></li>
+   <li><a href="{{ site.baseurl }}/services/">{% include b.html fr="Services" en="Services" %}</a></li>
+  </ul>
+  <ul class="flinks">
+   <li><a href="{{ site.baseurl }}/conseil/">{% include b.html fr="Le conseil" en="The Board" %}</a></li>
+   <li><a href="{{ site.baseurl }}/plaintes/">{% include b.html fr="Plaintes" en="Complaints" %}</a></li>
    <li><a href="{{ site.baseurl }}/confidentialite/">{% include b.html fr="Politique de confidentialité" en="Privacy policy" %}</a></li>
    <li><a href="{{ site.baseurl }}/conditions/">{% include b.html fr="Conditions d'utilisation" en="Terms of use" %}</a></li>
    <li><a href="{{ site.baseurl }}/contact/#app-install">{% include b.html fr="Installer sur votre téléphone" en="Install on your phone" %}</a></li>

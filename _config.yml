@@ -16,6 +16,11 @@ indexable: false
 # goatcounter.com puis mettre ici le code choisi, ex. "ambiancers". Vide = désactivé.
 goatcounter: ""
 
+# Formulaire « Signaler un problème ». Vide = le formulaire ouvre un courriel prérempli
+# vers l'adresse ci-dessus (aucun service externe). Pour recevoir les photos directement,
+# créer un formulaire gratuit sur formspree.io et coller ici son adresse, ex. "https://formspree.io/f/abcd1234".
+form_endpoint: ""
+
 permalink: /nouvelles/:year/:month/:title/
 timezone: America/Toronto
 markdown: kramdown
