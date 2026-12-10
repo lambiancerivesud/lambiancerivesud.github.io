@@ -462,3 +462,13 @@ main>.band:not(.bare):not(.pagehead)>.wrap,.pagehead .wrap{background:#fff;-webk
 }
 @media(max-width:1380px){.login-btn span{display:none}.login-btn{padding:9px}}
 @media(max-width:600px){.h3-photos{height:120px}}
+/* Langue : un seul bouton visible sur mobile (la langue à choisir) */
+@media(max-width:600px){
+ .sb-tools .lang{display:inline-flex;border:1px solid rgba(20,35,43,.18);border-radius:999px;background:#fff}
+ .sb-tools .lang button{padding:0 12px;min-height:44px;min-width:44px;font-weight:800}
+ .sb-tools .lang button[aria-pressed=true]{display:none}
+ .urg-btn{padding:0 10px}
+ .sb-tools{gap:6px}
+}
+@media(max-width:600px){.sb-tools .login-btn{display:none}.brand{gap:8px}.brand .bname b{font-size:16px}}
+@media(max-width:360px){.urg-btn span{display:none}}

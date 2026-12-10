@@ -9,6 +9,11 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.3.2] - 2026-12-10
+### Modifié
+- Le site s'ouvre toujours en français. Le choix « EN » reste actif pendant la visite seulement (plus de mémoire permanente).
+- Mobile : bouton de langue visible dans l'en-tête (un seul bouton, « EN » ou « FR » selon la langue affichée).
+
 ## [3.3.1] - 2026-12-10
 Commit `521fd91`. Approuvé par Gersom (carte « Oui, pousse sur main »).
 ### Ajouté

@@ -4,12 +4,13 @@ var app=document.getElementById('app');
 function lang(){return app.getAttribute('lang-x')}
 function setLang(l){
  app.setAttribute('lang-x',l);document.documentElement.lang=l;
- try{localStorage.setItem('lang',l)}catch(e){}
+ try{sessionStorage.setItem('lang',l)}catch(e){}
  var f=document.getElementById('bfr'),e=document.getElementById('ben');
  if(f){f.setAttribute('aria-pressed',l==='fr');e.setAttribute('aria-pressed',l==='en')}
  var q=document.getElementById('q');if(q)q.placeholder=l==='en'?'Search: moving, balcony, register…':'Rechercher : déménagement, balcon, registre…';
 }
-var start='fr';try{if(localStorage.getItem('lang')==='en')start='en'}catch(e){}
+/* On arrive toujours en français ; le choix EN est gardé seulement pendant la visite. */
+var start='fr';try{localStorage.removeItem('lang');if(sessionStorage.getItem('lang')==='en')start='en'}catch(e){}
 setLang(start);
 document.getElementById('bfr').onclick=function(){setLang('fr')};
 document.getElementById('ben').onclick=function(){setLang('en')};
