@@ -89,6 +89,10 @@ function check(){
  var d=f.description.value.trim();if(show('description',d.length<20)){bad=true;first=first||f.description}
  if(show('nom',f.nom.value.trim().length<2)){bad=true;first=first||f.nom}
  if(show('courriel',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.courriel.value.trim()))){bad=true;first=first||f.courriel}
+ var vq=document.getElementById('verif');
+ if(vq&&show('verif',parseInt(vq.value,10)!==qa+qb)){bad=true;first=first||vq}
+ var ts=f.querySelector('.cf-turnstile');
+ if(ts){var tk=f.querySelector('[name="cf-turnstile-response"]');if(show('captcha',!tk||!tk.value)){bad=true;first=first||ts}}
  if(first)first.focus();
  return !bad;
 }
@@ -108,7 +112,7 @@ f.addEventListener('submit',function(e){
   btn.disabled=true;
   var data=new FormData(f);data.append('_subject',subject);
   fetch(f.getAttribute('action'),{method:'POST',body:data,headers:{'Accept':'application/json'}})
-   .then(function(r){if(!r.ok)throw 0;f.reset();fb.hidden=true;document.getElementById('report-sent').hidden=false;document.getElementById('report-sent').scrollIntoView({block:'nearest'})})
+   .then(function(r){if(!r.ok)throw 0;f.reset();newQ();if(window.turnstile)try{turnstile.reset()}catch(x){}fb.hidden=true;document.getElementById('report-sent').hidden=false;document.getElementById('report-sent').scrollIntoView({block:'nearest'})})
    .catch(function(){fallback('error')})
    .then(function(){btn.disabled=false});
   return;
@@ -123,6 +127,7 @@ if(cp)cp.addEventListener('click',function(){var t=document.getElementById('fb-t
 var pre=new URLSearchParams(location.search).get('type');
 if(pre){var m={demenagement:'Déménagement',document:'Document'}[pre];var el=m&&f.querySelector('input[name=categorie][value="'+m+'"]');if(el)el.checked=true}
 var start=Date.now();
+var qa=3,qb=4;function newQ(){qa=1+Math.floor(Math.random()*8);qb=1+Math.floor(Math.random()*8);var a=document.getElementById('cq-a'),b=document.getElementById('cq-b');if(a){a.textContent=qa;b.textContent=qb}}newQ();
 })();
 
 /* Bouton Urgence : fenêtre avec les numéros */

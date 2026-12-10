@@ -51,6 +51,12 @@ intro_en: "It only takes a few minutes. The Board replies within 24 to 72 hours,
    <div class="field"><label for="nom">{% include b.html fr="5. Votre nom et unité" en="5. Your name and unit" %}</label><input id="nom" name="nom" required maxlength="80" placeholder="Ex. : Marie, unité 204" aria-describedby="err-nom" autocomplete="name"><p class="err" id="err-nom" hidden>{% include b.html fr="Merci d'indiquer votre nom et votre numéro d'unité." en="Enter your name and unit." %}</p></div>
    <div class="field"><label for="courriel">{% include b.html fr="Courriel pour la réponse" en="Email for the reply" %}</label><input id="courriel" name="courriel" type="email" required maxlength="120" placeholder="nom@exemple.com" aria-describedby="err-courriel" autocomplete="email"><p class="err" id="err-courriel" hidden>{% include b.html fr="Veuillez entrer une adresse courriel valide, par ex. nom@exemple.com" en="Enter a valid email, e.g. name@example.com" %}</p></div>
   </div>
+  {% if site.turnstile_sitekey != "" %}
+  <div class="field captcha"><p class="lbl">{% include b.html fr="6. Vérification anti-robot" en="6. Robot check" %}</p><div class="cf-turnstile" data-sitekey="{{ site.turnstile_sitekey }}" data-language="auto"></div><p class="err" id="err-captcha" hidden>{% include b.html fr="Veuillez compléter la vérification avant d'envoyer." en="Please complete the check before sending." %}</p></div>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  {% else %}
+  <div class="field captcha"><label for="verif">{% include b.html fr="6. Vérification anti-robot : combien font" en="6. Robot check: what is" %} <b id="cq-a">3</b> + <b id="cq-b">4</b> ?</label><input id="verif" inputmode="numeric" pattern="[0-9]*" maxlength="3" required autocomplete="off" aria-describedby="err-verif"><p class="err" id="err-verif" hidden>{% include b.html fr="Réponse incorrecte. Faites le calcul et réessayez." en="Wrong answer. Do the sum and try again." %}</p></div>
+  {% endif %}
   <div class="hp" aria-hidden="true"><label for="site_web">Site web</label><input id="site_web" name="_gotcha" tabindex="-1" autocomplete="off"></div>
   <div class="submit-row">
    <p class="hint">{% include b.html fr="Protégé contre le pourriel. Vos données servent seulement à traiter la demande." en="Spam-protected. Your data is only used to handle the request." %} <a href="{{ site.baseurl }}/confidentialite/">{% include b.html fr="Confidentialité" en="Privacy" %}</a></p>

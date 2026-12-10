@@ -625,3 +625,7 @@ a.pb-chip:hover img{opacity:.85}
 .ca-kids>.rr::before{content:"";position:absolute;left:50%;top:-23px;width:2px;height:22px;background:#d9c4a3}
 .coop .t-root::after{background:#d9c4a3}
 @media(max-width:900px){.ca-tree{align-items:stretch}.ca-tree .t-root{text-align:center}.ca-tree .t-root::after{left:24px}.ca-kids{margin-top:22px;padding-left:24px;border-left:2px solid #d9c4a3;margin-left:24px;width:auto}.ca-kids::before{display:none}.ca-kids>.rr::before{left:-25px;top:40px;width:24px;height:2px}}
+/* v3.9 : vérification anti-robot du formulaire */
+.captcha #verif{max-width:120px;font-size:1.1rem;text-align:center}
+.captcha .lbl{font-weight:700;margin:0 0 6px}
+.captcha label b{color:var(--blue)}

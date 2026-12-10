@@ -14,6 +14,7 @@ Le président du conseil d'administration, M. Steeve Joseph, est responsable de 
 
 ## Ce que ce site recueille
 - **Aucun compte.** Le seul formulaire, « Demandes et urgence », recueille votre nom, votre unité, votre courriel et la description du problème. {% if site.form_endpoint != "" %}À l'envoi, vos réponses sont transmises au courriel du syndicat par Formspree, un service d'envoi de formulaires situé aux États-Unis, qui les conserve au plus 30 jours. Rien n'est conservé sur ce site.{% else %}À l'envoi, il prépare un courriel vers le syndicat depuis votre propre messagerie : rien n'est conservé sur ce site.{% endif %}
+- **Vérification anti-robot.** {% if site.turnstile_sitekey != "" %}Avant l'envoi, le formulaire utilise Cloudflare Turnstile, un service qui vérifie que vous n'êtes pas un robot, sans publicité ni suivi publicitaire.{% else %}Avant l'envoi, le formulaire pose une petite question de calcul, vérifiée dans votre navigateur.{% endif %}
 - **Aucun témoin (cookie) publicitaire ou de suivi.** Le site retient seulement votre choix de langue, enregistré dans votre navigateur. Les polices sont hébergées sur le site : aucun appel à des services tiers. Aucun bandeau de consentement n'est donc nécessaire.
 - **Statistiques de visite anonymes.** Si elles sont activées, nous utilisons GoatCounter, un outil qui n'utilise pas de témoins et ne conserve pas votre adresse IP. Il sert seulement à savoir quelles pages sont utiles.
 - **Hébergement.** Le site est hébergé par GitHub Pages (GitHub, Inc.), qui peut enregistrer des données techniques, comme l'adresse IP, pour la sécurité du service.
@@ -34,6 +35,7 @@ The President of the Board of Directors, Mr. Steeve Joseph, is responsible for t
 
 ## What this site collects
 - **No account.** The only form, “Requests & emergency”, collects your name, unit, email and a description of the problem. {% if site.form_endpoint != "" %}When you send it, your answers are delivered to the Syndicate's email by Formspree, a US-based form service that keeps them for at most 30 days. Nothing is stored on this site.{% else %}When you send it, it prepares an email to the Syndicate from your own mail app: nothing is stored on this site.{% endif %}
+- **Robot check.** {% if site.turnstile_sitekey != "" %}Before sending, the form uses Cloudflare Turnstile, a service that checks you are not a robot, without advertising or ad tracking.{% else %}Before sending, the form asks a small sum, checked in your browser.{% endif %}
 - **No advertising or tracking cookies.** The site only remembers your language choice, stored in your browser. Fonts are hosted on the site: no calls to third-party services. No consent banner is therefore needed.
 - **Anonymous visit statistics.** When enabled, we use GoatCounter, a tool that uses no cookies and does not store your IP address. It only tells us which pages are useful.
 - **Hosting.** The site is hosted by GitHub Pages (GitHub, Inc.), which may log technical data such as IP addresses for the security of the service.
