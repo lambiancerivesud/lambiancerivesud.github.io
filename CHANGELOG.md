@@ -10,6 +10,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.6.0] - 2026-12-10
+
+Commit `68c8c36`. Approuvé par Gersom (carte de décision, 2026-12-10 15 h 02, heure de Toronto).
 ### Modifié
 - Accueil : nouvelle grande photo de la cour entre les deux immeubles (tirée de l'infolettre nº 2, texte retiré), avec un léger mouvement (zoom lent et reflet de lumière, coupés si l'appareil demande moins d'animations). Le bloc « Bienvenue chez vous » chevauche la photo.
 - Bouton « Demandes et urgence » : icône de téléphone rouge ; le bouton devient rouge au survol (en-tête et accueil).
