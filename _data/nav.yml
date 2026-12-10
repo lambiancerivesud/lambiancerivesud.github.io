@@ -3,4 +3,4 @@
 - { url: /nouvelles/, fr: Nouvelles, en: News }
 - { url: /procedures/, fr: Guides, en: Guides, also: [/services/] }
 - { url: /documents/, fr: "Règles &amp; Docs", en: "Rules &amp; Docs", also: [/reglements/] }
-- { url: /conseil/, fr: Syndicat, en: Syndicate, also: [/travaux/, /plaintes/, /contact/] }
+- { url: /conseil/, fr: "À propos", en: About, also: [/travaux/, /plaintes/, /contact/] }
