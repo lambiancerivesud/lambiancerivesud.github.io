@@ -19,7 +19,7 @@ Le président du conseil d'administration, M. Steeve Joseph, est responsable de 
 - **Hébergement.** Le site est hébergé par GitHub Pages (GitHub, Inc.), qui peut enregistrer des données techniques, comme l'adresse IP, pour la sécurité du service.
 
 ## Quand vous nous écrivez
-Les courriels envoyés au syndicat (signalements, plaintes, demandes de documents) servent uniquement à traiter votre demande et à administrer l'immeuble. Ils ne sont communiqués qu'aux personnes qui doivent les traiter (conseil d'administration, gestionnaire, gardien, professionnels mandatés) ou lorsque la loi l'exige. Le nom d'une personne qui porte plainte reste confidentiel.
+Les courriels envoyés au syndicat (signalements, plaintes, demandes de documents) servent uniquement à traiter votre demande et à administrer l'immeuble. Ils ne sont communiqués qu'aux personnes qui doivent les traiter (conseil d'administration, gérant d'immeuble, gardien, professionnels mandatés) ou lorsque la loi l'exige. Le nom d'une personne qui porte plainte reste confidentiel.
 
 ## Vos droits
 Vous pouvez demander l'accès à vos renseignements, leur rectification ou le retrait de votre consentement en écrivant au responsable ci-dessus. Vous pouvez aussi vous adresser à la [Commission d'accès à l'information du Québec](https://www.cai.gouv.qc.ca/).
@@ -39,7 +39,7 @@ The President of the Board of Directors, Mr. Steeve Joseph, is responsible for t
 - **Hosting.** The site is hosted by GitHub Pages (GitHub, Inc.), which may log technical data such as IP addresses for the security of the service.
 
 ## When you email us
-Emails sent to the Syndicate (reports, complaints, document requests) are used only to handle your request and to manage the building. They are shared only with the people who must handle them (Board of Directors, manager, caretaker, appointed professionals) or when the law requires it. The name of a person who files a complaint remains confidential.
+Emails sent to the Syndicate (reports, complaints, document requests) are used only to handle your request and to manage the building. They are shared only with the people who must handle them (Board of Directors, building manager, caretaker, appointed professionals) or when the law requires it. The name of a person who files a complaint remains confidential.
 
 ## Your rights
 You may request access to your information, its correction, or withdraw your consent by writing to the person in charge above. You may also contact the [Commission d'accès à l'information du Québec](https://www.cai.gouv.qc.ca/en).

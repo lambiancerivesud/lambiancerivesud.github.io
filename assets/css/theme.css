@@ -591,3 +591,29 @@ a.pb-chip:hover img{opacity:.85}
 .rr-help{margin-top:18px;padding:14px 18px;border-radius:16px;background:#e6f0f2}.rr-help p{margin:4px 0}
 @media(max-width:900px){.rr-grid,.rr-grid.two{grid-template-columns:1fr}}
 @media(max-width:640px){.t-root::after{left:1px}.t-kids{grid-template-columns:1fr;gap:12px;margin-top:22px;padding-left:20px;border-left:2px solid #9cc3cb;max-width:420px}.t-kids::before{display:none}.t-node::before{left:-21px;top:50%;width:20px;height:2px}.t-root::after{height:22px}.tree{align-items:stretch;max-width:440px;margin-left:auto;margin-right:auto}.t-root{text-align:center}}
+/* v3.8 : À propos style coop (chaleureux, les gens d'abord) */
+.coop{background:#fffaf2;border-color:#f0e3cf}
+.coop .eyebrow{color:#a4522b}
+.coop h2{color:#2f3b2f}
+.coop-lead{font-size:1.08rem;max-width:720px;color:#4a4f45;margin:0 0 8px}
+.coop .t-root{background:#5d8a6b;border-radius:999px;padding:12px 30px;box-shadow:0 6px 16px rgba(93,138,107,.3)}
+.coop .t-root::after,.coop .t-kids::before,.coop .t-node::before{background:#d9c4a3}
+.coop .t-node{background:#fff;border:1px solid #efe2cc;border-radius:22px;padding:18px 14px 16px;align-items:center;gap:4px;box-shadow:0 8px 22px rgba(120,90,50,.08);transition:transform .2s,box-shadow .2s}
+.coop .t-node:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(120,90,50,.14)}
+.coop .t-node img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:4px solid var(--ring,#e9b98f);margin-bottom:6px}
+.coop .t-node b{font-size:1.1rem;color:#2f3b2f}
+.coop .t-node .t-r{color:#7a6a55}
+.c-steeve{--ring:#e9b98f;--tint:#fdf1e6}.c-sia{--ring:#a8c8b0;--tint:#eef6f0}.c-azadeh{--ring:#c9b6dd;--tint:#f4effa}.c-jean{--ring:#9ec3d0;--tint:#ecf5f8}.c-arturo{--ring:#e6c46d;--tint:#fbf5e3}
+.coop .rr-t{color:#2f3b2f}
+.coop .rr{background:var(--tint,#fff);border:1px solid rgba(120,90,50,.12);border-radius:22px;padding:18px 20px}
+.rr-h{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.rr-h img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--ring,#e9b98f);flex:none}
+.rr-h h4{margin:0;display:flex;flex-direction:column;gap:2px}
+.rr-n{font:700 1.05rem var(--display);color:#2f3b2f}
+.rr-role{font-size:.88rem;font-weight:600;color:#7a5a3a}
+.coop .rr ul{list-style:none;padding:0;gap:6px}
+.coop .rr li{position:relative;padding-left:22px}
+.coop .rr li::before{content:"";position:absolute;left:4px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--ring,#e9b98f)}
+.coop .rr-help{background:#eef5ef;border:1px solid #d6e6d9}
+@media(max-width:640px){.coop .t-node{flex-direction:row;text-align:left;padding:12px;gap:12px}.coop .t-node img{width:60px;height:60px;margin:0}.coop .t-node{display:grid;grid-template-columns:60px 1fr;grid-template-rows:auto auto;column-gap:12px}.coop .t-node img{grid-row:1/3}.coop .t-node .t-r{align-self:end}.coop .t-node b{align-self:start}}
+@media(max-width:640px){.coop .t-kids{border-left-color:#d9c4a3}}
