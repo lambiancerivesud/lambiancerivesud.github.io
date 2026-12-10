@@ -23,6 +23,11 @@ form_endpoint: ""
 # true seulement avec un plan Formspree payant (le plan gratuit refuse les photos jointes).
 form_uploads: false
 
+# Portail des résidents (plateforme de connexion : Condo Control, BuildingLink, etc.).
+# Vide = la page /portail/ affiche « bientôt disponible ». Coller ici l'adresse de connexion.
+portail_url: ""
+portail_nom: ""
+
 permalink: /nouvelles/:year/:month/:title/
 timezone: America/Toronto
 markdown: kramdown

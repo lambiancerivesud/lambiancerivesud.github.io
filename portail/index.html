@@ -1,0 +1,23 @@
+---
+title: "Portail des résidents"
+title_en: "Resident portal"
+description: "Se connecter au portail des résidents de L'Ambiance Rive-Sud."
+kicker_fr: "Connexion"
+kicker_en: "Sign in"
+intro_fr: "Votre espace personnel : suivi de vos demandes, réservations et documents de copropriété."
+intro_en: "Your personal space: track your requests, bookings and condo documents."
+---
+<section class="band"><div class="wrap narrow portal-page">
+{% if site.portail_url != "" %}
+ <p>{% include b.html fr="Vous allez être redirigé vers le portail" en="You are being redirected to the portal" %}{% if site.portail_nom != "" %} {{ site.portail_nom }}{% endif %}…</p>
+ <p><a class="cta big-cta" href="{{ site.portail_url }}" rel="noopener">{% include b.html fr="Ouvrir le portail" en="Open the portal" %}</a></p>
+ <script>setTimeout(function(){location.href={{ site.portail_url | jsonify }}},800)</script>
+{% else %}
+ <div class="soon">
+  <h2>{% include b.html fr="Bientôt disponible" en="Coming soon" %}</h2>
+  <p>{% include b.html fr="Le conseil met en place un portail en ligne pour les résidents. Vous pourrez y suivre vos demandes, réserver l'ascenseur et consulter les documents de la copropriété. Vous recevrez vos accès par courriel dès son ouverture." en="The Board is setting up an online portal for residents. You will be able to track your requests, book the elevator and view condo documents. You will receive your access by email as soon as it opens." %}</p>
+  <p>{% include b.html fr="En attendant, tout reste accessible ici :" en="In the meantime, everything is available here:" %}</p>
+  <p class="soon-links"><a class="cta" href="{{ site.baseurl }}/signaler/">{% include b.html fr="Demande de service" en="Service request" %}</a> <a class="btn" href="{{ site.baseurl }}/documents/">Documents</a> <a class="btn" href="mailto:{{ site.email }}">{% include b.html fr="Nous écrire" en="Email us" %}</a></p>
+ </div>
+{% endif %}
+</div></section>
