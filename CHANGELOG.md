@@ -10,6 +10,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.3.3] - 2026-12-10
+Commit `614cf84`. Approuvé par Gersom (carte « Oui, publie »).
 ### Corrigé (QA visuel complet : 19 pages × ordinateur/mobile × FR/EN, axe-core WCAG AA = 0 violation)
 - Espaces insécables en français (« ? », « : », « 2 000 000 $ », « 8 h ») : plus de signe ou de chiffre seul en début de ligne.
 - Numéros de téléphone jamais coupés sur deux lignes.
