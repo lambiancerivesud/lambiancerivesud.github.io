@@ -10,6 +10,8 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.9.0] - 2026-12-10
+
+Commit `1a445ac`. Approuvé par Gersom (carte de décision, 2026-12-10 17 h 20, heure de Toronto).
 ### Ajouté
 - Formulaire « Demandes et urgence » : vérification anti-robot (CAPTCHA) avant l'envoi. Par défaut, une petite question de calcul qui change à chaque visite, vérifiée dans le navigateur, sans témoin ni service tiers. Elle s'ajoute au champ piège invisible et au délai minimal déjà en place.
 - Option Cloudflare Turnstile prête : mettre la clé de site publique dans `turnstile_sitekey` (`_config.yml`) et la clé secrète dans Formspree ; Turnstile remplace alors la question de calcul et Formspree vérifie chaque envoi côté serveur.
