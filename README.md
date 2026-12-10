@@ -1,6 +1,6 @@
 # L'Ambiance Rive-Sud — Portail des résidents
 
-**Version du site : 3.5.0** · **Dernière mise à jour : 2026-12-10** · Site : https://lambiancerivesud.github.io
+**Version du site : 3.6.0** · **Dernière mise à jour : 2026-12-10** · Site : https://lambiancerivesud.github.io
 
 Site d'information des résidents des 1470 et 1500, rue Palerme, Brossard, pour le
 Syndicat des copropriétaires de L'Ambiance Rive-Sud. Bilingue (français d'abord, anglais

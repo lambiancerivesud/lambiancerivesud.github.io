@@ -529,3 +529,29 @@ a.pb-chip:hover img{opacity:.85}
 @media(max-width:600px){.eng-grid{grid-template-columns:1fr}}
 .login-btn .lb-s{display:none!important}
 @media(max-width:600px){.login-btn .lb-l{display:none!important}.login-btn .lb-s{display:inline!important}}
+/* v3.6 : photo d'accueil premium, bouton Demandes et urgence */
+.hero4 .wrap{position:relative}
+.h4-photo{position:relative;margin:0;height:clamp(260px,40vw,500px);border-radius:32px;overflow:hidden;border:1px solid rgba(255,255,255,.7);box-shadow:0 24px 60px rgba(10,30,40,.28);animation:rise .9s cubic-bezier(.2,.7,.2,1) both;isolation:isolate}
+.h4-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform-origin:50% 70%;animation:kb4 26s ease-in-out infinite alternate}
+.h4-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,40,0) 45%,rgba(8,24,40,.32) 100%),radial-gradient(120% 90% at 50% 40%,transparent 60%,rgba(8,24,40,.22) 100%);pointer-events:none}
+.h4-glint{position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%);transform:translateX(-60%);animation:glint 9s ease-in-out 1.2s infinite;pointer-events:none;z-index:1}
+@keyframes kb4{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.12) translate3d(-1.5%,-1%,0)}}
+@keyframes glint{0%,55%{transform:translateX(-60%)}85%,100%{transform:translateX(60%)}}
+.h4-grid{position:relative;z-index:2;margin:-96px auto 0;max-width:1040px;padding:0 clamp(0px,2vw,24px)}
+.h4-grid .h3-card{flex:1 1 100%;box-shadow:0 18px 48px rgba(10,30,40,.18);animation:rise .9s .2s cubic-bezier(.2,.7,.2,1) both}
+@media(min-width:1000px){.h4-grid .h3-actions{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:600px){.h4-photo{height:230px;border-radius:24px}.h4-grid{margin-top:-36px;padding:0 8px}}
+.urg-cta{gap:10px}
+.ph-dot{display:inline-grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:#fff;color:#d32f2f;box-shadow:0 0 0 0 rgba(211,47,47,.5);transition:transform .2s}
+.ph-dot .ph{width:17px;height:17px;color:#d32f2f}
+.h3-actions a.urg-cta svg.ph{color:#d32f2f}
+.cta.urg-cta{align-items:center;padding-left:8px;transition:background .2s,box-shadow .2s}
+.urg-cta:hover,.urg-cta:focus-visible{background:#c62828!important;border-color:#c62828!important;color:#fff!important;box-shadow:0 8px 22px rgba(198,40,40,.35)}
+.urg-cta:hover .ph-dot{animation:ring .6s ease-in-out 2;}
+@keyframes ring{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}40%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(6deg)}}
+.urg-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.urg-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.h4-photo,.h4-photo img,.h4-glint,.h4-grid .h3-card,.urg-cta:hover .ph-dot{animation:none!important}.h4-glint{display:none}}
+.h3-actions a .ph-dot svg{display:block!important}
+@media(min-width:1101px){.mainmenu ul{gap:4px 14px}.mainmenu ul a{font-size:15px}.sb-tools{gap:8px}.ph-dot{width:26px;height:26px}.cta.urg-cta{padding:0 16px 0 6px}.login-btn{padding:9px 12px!important}}
+@media(min-width:1101px) and (max-width:1260px){.login-btn .lb-l{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.login-btn{padding:9px!important;min-width:44px;justify-content:center}}

@@ -4,21 +4,24 @@ title: "Accueil"
 title_en: "Home"
 description: "Portail des résidents des 1470 et 1500, rue Palerme, Brossard : avis, demandes de service, documents, règlements et questions fréquentes."
 ---
-<section class="band hero3 bare"><div class="wrap h3-grid">
+<section class="band hero3 hero4 bare"><div class="wrap">
+ <figure class="h4-photo">
+  <img src="{{ site.baseurl }}/assets/hero-ambiance.jpg" srcset="{{ site.baseurl }}/assets/hero-ambiance-800.jpg 800w, {{ site.baseurl }}/assets/hero-ambiance.jpg 1590w" sizes="(max-width: 1280px) 100vw, 1240px" alt="La cour intérieure entre les deux immeubles de L'Ambiance Rive-Sud, rue Palerme, à Brossard" width="1590" height="762" fetchpriority="high">
+  <span class="h4-glint" aria-hidden="true"></span>
+ </figure>
+ <div class="h3-grid h4-grid">
  <div class="glass h3-card">
   <p class="eyebrow">1500 et 1470, rue Palerme · Brossard</p>
   <h1>{% include b.html fr="Bienvenue chez vous." en="Welcome home." %}</h1>
   <p class="h3-q" id="aide">{% include b.html fr="Comment pouvons-nous vous aider aujourd'hui ?" en="How can we help you today?" %}</p>
   <nav class="h3-actions" aria-labelledby="aide">
-   <a class="primary" href="{{ site.baseurl }}/signaler/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>{% include b.html fr="Demandes et urgence" en="Requests &amp; emergency" %}</a>
+   <a class="primary urg-cta" href="{{ site.baseurl }}/signaler/"><span class="ph-dot"><svg class="ph" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>{% include b.html fr="Demandes et urgence" en="Requests &amp; emergency" %}</a>
    <a class="" href="{{ site.baseurl }}/signaler/?type=demenagement"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>{% include b.html fr="Planifier un déménagement" en="Plan a move" %}</a>
    <a class="" href="{{ site.baseurl }}/reglements/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg>{% include b.html fr="Consulter les règlements" en="Read the rules" %}</a>
    <a class="" href="{{ site.baseurl }}/documents/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>{% include b.html fr="Demander un document" en="Get a document" %}</a>
   </nav>
   {% include searchbox.html compact=true %}
  </div>
- <div class="h3-photos one">
-  <figure><img src="{{ site.baseurl }}/assets/pano-1500.jpg" alt="L'immeuble L'Ambiance Rive-Sud, rue Palerme, à Brossard" width="293" height="452" fetchpriority="high"></figure>
  </div>
 </div></section>
 <section class="band bare" aria-labelledby="avis"><div class="wrap">

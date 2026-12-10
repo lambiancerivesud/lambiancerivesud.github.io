@@ -9,6 +9,15 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.6.0] - 2026-12-10
+### Modifié
+- Accueil : nouvelle grande photo de la cour entre les deux immeubles (tirée de l'infolettre nº 2, texte retiré), avec un léger mouvement (zoom lent et reflet de lumière, coupés si l'appareil demande moins d'animations). Le bloc « Bienvenue chez vous » chevauche la photo.
+- Bouton « Demandes et urgence » : icône de téléphone rouge ; le bouton devient rouge au survol (en-tête et accueil).
+- Coordonnées (pied de page et page Contact) : « Adresse : Bureau 105, 1500, rue Palerme » et lien « Cliquez ici pour nous envoyer un courriel ».
+- En-tête ordinateur resserré : le menu ne touche plus « Portail Résident » (entre 1101 et 1260 px, ce bouton n'affiche que l'icône).
+### Retiré
+- Bouton « Appeler le 911 » (page Demandes et urgence), ligne « Danger immédiat : 911 » (pied de page) et mention du 911 sur la page 404. La mention dans les conditions d'utilisation est conservée.
+
 ## [3.5.0] - 2026-12-10
 
 Commit `91b6805`. Approuvé par Gersom (carte de décision, 2026-12-10 14 h 45, heure de Toronto).

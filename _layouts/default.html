@@ -27,8 +27,8 @@
 {% include tabbar.html %}
 <footer class="sitefoot band"><div class="wrap">
  <div class="fgrid">
-  <div><b class="fbrand">L’Ambiance Rive-Sud</b><br>Syndicat des copropriétaires<br>1500, rue Palerme, bureau 105<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-  <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br>{% include b.html fr="Gardien :" en="Caretaker:" %} <a href="tel:+15149521796">514-952-1796</a><br>{% include b.html fr="Danger immédiat :" en="Immediate danger:" %} <a href="tel:911">911</a></div>
+  <div><b class="fbrand">L’Ambiance Rive-Sud</b><br>Syndicat des copropriétaires<br>{% include b.html fr="Adresse :" en="Address:" %} {% include b.html fr="Bureau 105, 1500, rue Palerme" en="Suite 105, 1500 Palerme Street" %}<br>Brossard (Québec) J4W 3M6<br><a href="mailto:{{ site.email }}" title="{{ site.email }}">{% include b.html fr="Cliquez ici pour nous envoyer un courriel" en="Click here to send us an email" %}</a></div>
+  <div><b>{% include b.html fr="Urgence 24 h / 7 j" en="Emergency 24/7" %}</b><br>{% include b.html fr="Gardien :" en="Caretaker:" %} <a href="tel:+15149521796">514-952-1796</a></div>
   <ul class="flinks">
    <li><a href="{{ site.baseurl }}/nouvelles/">{% include b.html fr="Nouvelles" en="News" %}</a></li>
    <li><a href="{{ site.baseurl }}/procedures/">{% include b.html fr="Guides du résident" en="Resident guides" %}</a></li>
