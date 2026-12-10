@@ -10,6 +10,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.3.4] - 2026-12-10
+Commit `fdddd2a`. Approuvé par Gersom (carte « Oui, publie »).
 ### Corrigé
 - Liens vers une section (ex. Règlements → Balcons, Guides → Déménagement) : le titre s'arrête maintenant sous l'en-tête flottant au lieu d'être caché dessous, sur toutes les pages, ordinateur et mobile. Signalé par Gersom (capture iPhone).
 
