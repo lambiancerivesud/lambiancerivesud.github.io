@@ -10,6 +10,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
 ## [3.4.0] - 2026-12-10
+Commit `0a221c0`. Approuvé par Gersom (carte « Oui, publie »).
 ### Modifié
 - Menu à 4 entrées plus courtes : Avis · Guides · Règles & Docs · Syndicat (les mots ne peuvent plus se coller).
 - Accueil : « Règlements en bref » devient « Rappels importants » ; « 2 000 000 $ » en gras ; heures de travaux en liste (« Travaux permis seulement : lun. au ven. : 8 h à 18 h / sam. : 9 h à 13 h »).
