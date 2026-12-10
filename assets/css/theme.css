@@ -421,3 +421,5 @@ main>.band:not(.bare):not(.pagehead)>.wrap,.pagehead .wrap{background:#fff;-webk
 .brand .bname{display:flex;flex-direction:column;line-height:1.05}
 .brand .bname b{font:700 19px/1.05 var(--display);white-space:nowrap}
 @media(max-width:600px){.brand .logo{width:42px;height:42px}.brand .bname b{font-size:17px}}
+.pb-chip{background:none;padding:0}
+.pb-chip img{height:30px}
