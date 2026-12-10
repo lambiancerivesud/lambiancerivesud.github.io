@@ -414,3 +414,6 @@ main>.band:not(.bare):not(.pagehead)>.wrap,.pagehead .wrap{background:#fff;-webk
 .fallback{margin-top:16px;padding:16px;border-radius:14px;background:#fff7ed;border:1px solid #fdba74}
 .fallback p{margin:0 0 10px}
 .fallback textarea{width:100%;font:14px/1.45 var(--body,inherit);padding:10px;border-radius:10px;border:1px solid #d6d3d1;background:#fff;margin-bottom:10px}
+.poweredby{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.pb-chip{display:inline-flex;background:#fff;border-radius:10px;padding:6px 12px}
+.pb-chip img{display:block;height:28px;width:auto}
