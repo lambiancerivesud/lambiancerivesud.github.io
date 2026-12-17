@@ -11,7 +11,7 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 
 ## [3.10.0] - 2026-12-17
 
-Commit à venir. En attente d'approbation de Gersom.
+Commit `51c8978`. Approuvé par Gersom (message, 2026-12-17 14 h 38, heure de Toronto).
 ### Modifié
 - Page « Demandes et urgence » : les demandes non urgentes se font maintenant sur le portail des résidents Kohabit. Le formulaire du site est remplacé par une courte explication (c'est rapide, quelques minutes suffisent) et un bouton « Faire une demande sur le portail » qui redirige vers le portail. Les numéros d'urgence (gardien, AKWA) restent en haut de la page.
 - Accueil : l'adresse s'affiche « 1470 et 1500, rue Palerme » (ordre inversé).
