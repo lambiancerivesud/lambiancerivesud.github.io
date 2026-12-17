@@ -9,6 +9,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.10.1] - 2026-12-17
+
+En attente d'approbation (branche `shabs/adresse-accueil-en`).
+### Modifié
+- Accueil : l'adresse en haut de la carte d'accueil s'affiche aussi en anglais (« 1470 and 1500 Palerme Street · Brossard ») quand on choisit EN. Le texte français ne change pas.
+
 ## [3.10.0] - 2026-12-17
 
 Commit `51c8978`. Approuvé par Gersom (message, 2026-12-17 14 h 38, heure de Toronto).
