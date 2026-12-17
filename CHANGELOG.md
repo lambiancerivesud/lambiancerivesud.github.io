@@ -9,6 +9,12 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.10.1] - 2026-12-17
+
+### Retiré
+- Pied de page des pages légales : la phrase « Réalisé par M. Steeve Joseph, président du conseil d'administration, pour le Syndicat… » (FR et EN). La version et la date de mise à jour restent.
+- Section « Installer sur votre téléphone » de la page Contact, et son lien dans le pied de page.
+
 ## [3.10.0] - 2026-12-17
 
 Commit `51c8978`. Approuvé par Gersom (message, 2026-12-17 14 h 38, heure de Toronto).
