@@ -9,6 +9,14 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.10.0] - 2026-12-17
+
+Commit à venir. En attente d'approbation de Gersom.
+### Modifié
+- Page « Demandes et urgence » : les demandes non urgentes se font maintenant sur le portail des résidents Kohabit. Le formulaire du site est remplacé par une courte explication (c'est rapide, quelques minutes suffisent) et un bouton « Faire une demande sur le portail » qui redirige vers le portail. Les numéros d'urgence (gardien, AKWA) restent en haut de la page.
+- Accueil : l'adresse s'affiche « 1470 et 1500, rue Palerme » (ordre inversé).
+- Politique de confidentialité : le site n'a plus de formulaire ; les demandes passent par Kohabit, qui applique sa propre politique.
+
 ## [3.9.0] - 2026-12-10
 
 Commit `1a445ac`. Approuvé par Gersom (carte de décision, 2026-12-10 17 h 20, heure de Toronto).

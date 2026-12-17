@@ -629,3 +629,9 @@ a.pb-chip:hover img{opacity:.85}
 .captcha #verif{max-width:120px;font-size:1.1rem;text-align:center}
 .captcha .lbl{font-weight:700;margin:0 0 6px}
 .captcha label b{color:var(--blue)}
+/* Version 3.10 : demandes par le portail */
+.req-portal{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.rp-main{flex:999 1 480px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,32px)}
+.rp-main p{margin:0 0 16px}.rp-main .hint{margin:0}
+.rp-steps{flex:1 1 280px}.rp-steps h2{font-size:20px;margin:0 0 12px}
+.rp-main .big-cta{display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;text-align:center;line-height:1.25;padding-top:10px;padding-bottom:10px}
