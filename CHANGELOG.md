@@ -14,6 +14,7 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 ### Retiré
 - Pied de page des pages légales : la phrase « Réalisé par M. Steeve Joseph, président du conseil d'administration, pour le Syndicat… » (FR et EN). La version et la date de mise à jour restent.
 - Section « Installer sur votre téléphone » de la page Contact, et son lien dans le pied de page.
+- Page Contact, bloc « Nous joindre » : la ligne « Steeve Joseph, président du conseil d'administration ». Le bloc commence maintenant par le nom du syndicat.
 
 ## [3.10.0] - 2026-12-17
 
