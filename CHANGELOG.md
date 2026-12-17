@@ -9,6 +9,13 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions `MAJ
 
 Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis en ligne et qui a approuvé.
 
+## [3.9.1] - 2026-12-17
+
+En attente d'approbation (branche `ordre-1470-1500`).
+### Modifié
+- Accueil : l'adresse en haut de la carte d'accueil se lit maintenant « 1470 et 1500, rue Palerme » (au lieu de « 1500 et 1470 »), en français et en anglais (« 1470 and 1500 Palerme Street »).
+- Formulaire « Demandes et urgence » : dans la liste « Immeuble », le 1470 apparaît en premier, puis le 1500.
+
 ## [3.9.0] - 2026-12-10
 
 Commit `1a445ac`. Approuvé par Gersom (carte de décision, 2026-12-10 17 h 20, heure de Toronto).
