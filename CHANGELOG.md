@@ -16,6 +16,8 @@ Chaque entrée indique la date (AAAA-MM-JJ, heure de Montréal), le commit mis e
 - Section « Installer sur votre téléphone » de la page Contact, et son lien dans le pied de page.
 - Page Contact, bloc « Nous joindre » : la ligne « Steeve Joseph, président du conseil d'administration ». Le bloc commence maintenant par le nom du syndicat.
 
+Commit `d693bb2`. Approuvé par Gersom (réponse « oui » dans le fil, 2026-12-17, 17 h 59, heure de Toronto).
+
 ## [3.10.0] - 2026-12-17
 
 Commit `51c8978`. Approuvé par Gersom (message, 2026-12-17 14 h 38, heure de Toronto).
